@@ -1,0 +1,13 @@
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 5060 Laptop GPU, 591.91, 8151 MiB
+
+uv 0.13.9 (6b2d39dcc 2026-11-17 x86_64-pc-windows-msvc)
+Name          Length
+----          ------
+c1_solo.mp4  6247703
+c2_duo.mp4   4855286
+c3_group.mp4 9714398
+c4_hard.mp4  4786028
+CLIPS.md        2080
+
+
