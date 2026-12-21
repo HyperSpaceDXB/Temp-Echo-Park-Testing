@@ -1,0 +1,9 @@
+{
+    "exit_code":  0,
+    "start":  "2026-12-22T01:24:49.6063687+04:00",
+    "end":  "2026-12-22T01:24:49.8653801+04:00",
+    "seconds":  0.259,
+    "timed_out":  false,
+    "interrupted":  false,
+    "reason":  "finished"
+}
