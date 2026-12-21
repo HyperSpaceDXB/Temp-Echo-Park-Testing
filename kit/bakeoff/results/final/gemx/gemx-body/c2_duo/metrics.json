@@ -1,0 +1,65 @@
+{
+  "candidate": "gemx",
+  "variant": "gemx-body",
+  "runtime": "torch 2.11.0+cu128 fp16 + SOMA 0.3.3 fp32, ORT 1.22.0 CUDA YOLOX-m",
+  "ran_in": "windows-native",
+  "other_gpu_jobs_running": false,
+  "added_delay_frames": 0,
+  "vram_peak_mb_process": 3444.62548828125,
+  "output": {
+    "joint_count": 77,
+    "gives_rotations": true,
+    "rotation_format": "3x3 global Hips + 76 local matrices",
+    "has_heel_toe": false,
+    "has_contact": false,
+    "per_joint_confidence": false,
+    "causal": true
+  },
+  "notes": "17 common joints. ToeEnd proxy, no heel. YOLOX-m score >0.70, box bottom >60% height. Process peak is PyTorch allocated only. by_count_ms arrays are detection, pose batch, total.",
+  "by_count_ms": {
+    "2": {
+      "frames": 340,
+      "mean": [
+        29.589200588217114,
+        94.86779205514776,
+        124.52904383775176
+      ],
+      "median": [
+        28.82429992314428,
+        93.84755010250956,
+        124.08105004578829
+      ],
+      "p95": [
+        34.69082488445565,
+        109.68002498848364,
+        140.19207494566217
+      ]
+    }
+  },
+  "detector_stride": 1,
+  "clip": "c2_duo.mp4",
+  "frames": 360,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "clip_fps": 30.0,
+  "people_per_frame_mean": 2.0,
+  "timing_ms": {
+    "detect_per_frame": {
+      "mean": 29.589200588217114,
+      "p95": 34.69082488445565
+    },
+    "pose_per_person": {
+      "mean": 47.43389602757388,
+      "p95": 54.84001249424181
+    },
+    "total_per_frame": {
+      "mean": 124.52904383775176,
+      "p95": 140.19207494566217
+    }
+  },
+  "fps_end_to_end": 8.030255185311587,
+  "vram_peak_mb_gpu_total": 5320.72265625,
+  "vram_baseline_mb_gpu_total": 607.625
+}

@@ -1,0 +1,77 @@
+{
+  "candidate": "rtmw3d",
+  "variant": "rtmw3d-x",
+  "runtime": "rtmlib 0.0.16 + ORT 1.22.0 TensorrtExecutionProvider",
+  "ran_in": "windows-native",
+  "added_delay_frames": 0,
+  "other_gpu_jobs_running": true,
+  "vram_peak_mb_process": 0,
+  "timing_by_detected_count": {
+    "1": {
+      "frames": 12,
+      "detect_per_frame": {
+        "mean": 30.28130833990872,
+        "p95": 36.67490998050198
+      },
+      "pose_per_person": {
+        "mean": 8.209499976752946,
+        "p95": 9.57274999236688
+      },
+      "total_per_frame": {
+        "mean": 38.514966649624206,
+        "p95": 45.79661503667012
+      }
+    },
+    "2": {
+      "frames": 328,
+      "detect_per_frame": {
+        "mean": 30.151608839443682,
+        "p95": 35.36732504144311
+      },
+      "pose_per_person": {
+        "mean": 8.268610363834673,
+        "p95": 10.262842517113313
+      },
+      "total_per_frame": {
+        "mean": 46.714697566973726,
+        "p95": 53.868745057843626
+      }
+    }
+  },
+  "detector_stride": 1,
+  "output": {
+    "joint_count": 133,
+    "gives_rotations": false,
+    "rotation_format": "",
+    "has_heel_toe": true,
+    "has_contact": false,
+    "per_joint_confidence": true,
+    "causal": true
+  },
+  "notes": "19 common joints exported. Pose model rtmw3d-x. Detector CUDAExecutionProvider. People-count histogram: {1: 12, 2: 348}. Pose input batch: 1. Highest-scoring boxes limited to all. Per-process VRAM unavailable via NVML/WDDM (0 is missing).",
+  "clip": "c4_hard.mp4",
+  "frames": 360,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "clip_fps": 30.0,
+  "people_per_frame_mean": 1.9666666666666666,
+  "timing_ms": {
+    "detect_per_frame": {
+      "mean": 30.15618646887186,
+      "p95": 35.51069005625323
+    },
+    "pose_per_person": {
+      "mean": 8.267548500593685,
+      "p95": 10.262842517113313
+    },
+    "total_per_frame": {
+      "mean": 46.42529529930257,
+      "p95": 53.84396507870406
+    }
+  },
+  "fps_end_to_end": 21.539981459526068,
+  "vram_peak_mb_gpu_total": 1716.72265625,
+  "vram_baseline_mb_gpu_total": 607.625
+}

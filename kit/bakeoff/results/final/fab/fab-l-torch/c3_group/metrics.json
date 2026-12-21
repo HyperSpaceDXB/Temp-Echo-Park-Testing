@@ -1,0 +1,60 @@
+{
+  "candidate": "fab",
+  "variant": "fab-l",
+  "runtime": "torch 2.11.0+cu128 CUDA 12.8 BF16/FP32 graph + FP16 TRT detector",
+  "ran_in": "windows-native",
+  "added_delay_frames": 0,
+  "other_gpu_jobs_running": true,
+  "output": {
+    "joint_count": 19,
+    "gives_rotations": true,
+    "rotation_format": "MHR global 3x3 matrices in decoder",
+    "has_heel_toe": true,
+    "has_contact": true,
+    "per_joint_confidence": true,
+    "causal": true
+  },
+  "vram_peak_mb_process": 5743.5859375,
+  "detector_stride": 1,
+  "rotation_sets_copied": 1499,
+  "total_ms_by_count": {
+    "5": [
+      211,
+      703.996
+    ],
+    "6": [
+      55,
+      996.105
+    ],
+    "7": [
+      2,
+      2563.786
+    ]
+  },
+  "notes": "Local decoder config. SMPL off. Detector stride 1. CPU ContactGRU + 127 rotations copied. Process = Windows dedicated GPU memory, sampled 150 ms including load. Torch peak 1931.5 MiB. Other GPU processes via NVML. Box cap None. Timed count -> [frames, mean ms/frame] {5: [211, 703.996], 6: [55, 996.105], 7: [2, 2563.786]}",
+  "clip": "c3_group.mp4",
+  "frames": 288,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "clip_fps": 23.976023976023978,
+  "people_per_frame_mean": 5.204861111111111,
+  "timing_ms": {
+    "detect_per_frame": {
+      "mean": 15.659381344448775,
+      "p95": 23.274855013005435
+    },
+    "pose_per_person": {
+      "mean": 145.98502215810834,
+      "p95": 210.11181664653122
+    },
+    "total_per_frame": {
+      "mean": 777.8227735013674,
+      "p95": 1192.1799199772065
+    }
+  },
+  "fps_end_to_end": 1.285639909331148,
+  "vram_peak_mb_gpu_total": 6729.8203125,
+  "vram_baseline_mb_gpu_total": 607.625
+}

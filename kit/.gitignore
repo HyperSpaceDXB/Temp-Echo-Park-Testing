@@ -1,0 +1,69 @@
+# Unreal Engine build products and caches
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# IDE and generated project files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model weights and compiled engines: fetched or built by scripts, never committed
+*.onnx
+*.engine
+*.plan
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.trt
+
+# Agent runner: keep briefs and results, drop live state and bulky logs
+agent_jobs/inbox/
+agent_jobs/running/
+agent_jobs/rejected/
+agent_jobs/_selftest-*/
+agent_jobs/runner_status.json
+agent_jobs/runner_status.json.tmp
+agent_jobs/STOP
+agent_jobs/done/**/events.jsonl
+agent_jobs/done/**/stderr.log
+agent_jobs/done/**/run.cmd
+
+# Bake-off: throwaway. Keep scripts and results, drop media, models and environments
+bakeoff/_cache/
+bakeoff/_tools/
+bakeoff/_setup_done.txt
+bakeoff/clips/*
+!bakeoff/clips/CLIPS.md
+bakeoff/**/.venv/
+bakeoff/**/models/
+bakeoff/**/third_party/
+bakeoff/**/out/
+
+# Link to the Echo Park PC (its own git repo, see tools/park-link)
+park_link/
+park_link_laptop_status.json
+
+# Final measurement outputs: keep numbers and stills in git, not videos or per-frame poses
+bakeoff/results/final/**/*.mp4
+bakeoff/results/final/**/poses.jsonl
+bakeoff/results/final_park/**/*.mp4
+bakeoff/results/final_park/**/poses.jsonl

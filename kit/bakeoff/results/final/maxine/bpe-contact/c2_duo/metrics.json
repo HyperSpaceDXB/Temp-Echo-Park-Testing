@@ -1,0 +1,44 @@
+{
+  "candidate": "maxine",
+  "variant": "bpe-contact",
+  "ran_in": "windows-native",
+  "added_delay_frames": 119,
+  "other_gpu_jobs_running": true,
+  "vram_peak_mb_process": 4631.578125,
+  "runtime": "Maxine AR 1.2.1.0, CUDA 12.8, TensorRT 10.9, SM100, 3D 1.2.1.0",
+  "output": {
+    "joint_count": 77,
+    "gives_rotations": true,
+    "rotation_format": "local XYZW quaternion",
+    "has_heel_toe": false,
+    "has_contact": false,
+    "per_joint_confidence": true,
+    "causal": false
+  },
+  "notes": "Live calls after 20 inputs. Drain time separate in ready.json. Upload included in detection. No contact scores. Process VRAM from Windows dedicated usage, sampled about every 100 ms.",
+  "clip": "c2_duo.mp4",
+  "frames": 360,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "clip_fps": 30.0,
+  "people_per_frame_mean": 2.0,
+  "timing_ms": {
+    "detect_per_frame": {
+      "mean": 20.630884118487728,
+      "p95": 22.68592508044094
+    },
+    "pose_per_person": {
+      "mean": 79.13637779488721,
+      "p95": 80.18295250367373
+    },
+    "total_per_frame": {
+      "mean": 178.90363970826215,
+      "p95": 181.96045007789508
+    }
+  },
+  "fps_end_to_end": 5.5896012044847065,
+  "vram_peak_mb_gpu_total": 5238.72265625,
+  "vram_baseline_mb_gpu_total": 607.625
+}

@@ -1,0 +1,3558 @@
+[
+  {
+    "index": 0,
+    "name": "body_world",
+    "parent": -1,
+    "parent_name": null,
+    "rest_position_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 1,
+    "name": "root",
+    "parent": 0,
+    "parent_name": "body_world",
+    "rest_position_cm": [
+      0.0,
+      92.398696899,
+      0.0
+    ],
+    "rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      92.398696899,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 2,
+    "name": "l_upleg",
+    "parent": 1,
+    "parent_name": "root",
+    "rest_position_cm": [
+      8.204649925,
+      90.558113098,
+      0.532572091
+    ],
+    "rest_rotation_xyzw": [
+      -0.515856922,
+      0.493308574,
+      -0.444140762,
+      0.541550815
+    ],
+    "local_rest_position_cm": [
+      8.204649925,
+      -1.840580344,
+      0.532572091
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.515856922,
+      0.493308604,
+      -0.444140792,
+      0.541550815
+    ]
+  },
+  {
+    "index": 3,
+    "name": "l_lowleg",
+    "parent": 2,
+    "parent_name": "l_upleg",
+    "rest_position_cm": [
+      13.210977554,
+      48.951675415,
+      -1.88959074
+    ],
+    "rest_rotation_xyzw": [
+      -0.508469939,
+      0.501241148,
+      -0.437977314,
+      0.546252251
+    ],
+    "local_rest_position_cm": [
+      41.96937561,
+      -0.773126841,
+      2.07e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.000137978,
+      0.002078033,
+      0.013162067,
+      0.999911189
+    ]
+  },
+  {
+    "index": 4,
+    "name": "l_foot",
+    "parent": 3,
+    "parent_name": "l_lowleg",
+    "rest_position_cm": [
+      18.000001907,
+      7.388640881,
+      -6.188438416
+    ],
+    "rest_rotation_xyzw": [
+      -0.508469939,
+      0.501241148,
+      -0.437977314,
+      0.546252251
+    ],
+    "local_rest_position_cm": [
+      42.058300018,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 5,
+    "name": "l_talocrural",
+    "parent": 4,
+    "parent_name": "l_foot",
+    "rest_position_cm": [
+      18.000007629,
+      7.388590813,
+      -6.188443661
+    ],
+    "rest_rotation_xyzw": [
+      -0.508469939,
+      0.501241148,
+      -0.437977314,
+      0.546252251
+    ],
+    "local_rest_position_cm": [
+      5.08e-05,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 6,
+    "name": "l_subtalar",
+    "parent": 5,
+    "parent_name": "l_talocrural",
+    "rest_position_cm": [
+      18.878759384,
+      3.997180223,
+      -5.650736809
+    ],
+    "rest_rotation_xyzw": [
+      -0.06137535,
+      0.708376884,
+      -0.060696024,
+      0.70053643
+    ],
+    "local_rest_position_cm": [
+      3.396574497,
+      -0.898899138,
+      0.467183053
+    ],
+    "local_rest_rotation_xyzw": [
+      0.042845618,
+      0.039795849,
+      0.6030882,
+      0.795528233
+    ]
+  },
+  {
+    "index": 7,
+    "name": "l_transversetarsal",
+    "parent": 6,
+    "parent_name": "l_subtalar",
+    "rest_position_cm": [
+      18.945737839,
+      5.047990322,
+      0.367450833
+    ],
+    "rest_rotation_xyzw": [
+      -0.061375257,
+      0.708376586,
+      -0.06069598,
+      0.700536728
+    ],
+    "local_rest_position_cm": [
+      -6.109604836,
+      -1.181e-06,
+      -5.049e-06
+    ],
+    "local_rest_rotation_xyzw": [
+      7.2e-08,
+      -4.13e-07,
+      9.7e-08,
+      1.0
+    ]
+  },
+  {
+    "index": 8,
+    "name": "l_ball",
+    "parent": 7,
+    "parent_name": "l_transversetarsal",
+    "rest_position_cm": [
+      19.464960098,
+      2.08207798,
+      7.540588856
+    ],
+    "rest_rotation_xyzw": [
+      0.006842093,
+      0.784029365,
+      -0.005416458,
+      0.620662391
+    ],
+    "local_rest_position_cm": [
+      -6.561383247,
+      -4.156362534,
+      0.439362615
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.000864091,
+      0.110326402,
+      0.086844064,
+      0.990093648
+    ]
+  },
+  {
+    "index": 9,
+    "name": "l_lowleg_twist1_proc",
+    "parent": 3,
+    "parent_name": "l_lowleg",
+    "rest_position_cm": [
+      14.168782234,
+      40.639068604,
+      -2.749360323
+    ],
+    "rest_rotation_xyzw": [
+      -0.508469939,
+      0.501241148,
+      -0.437977314,
+      0.546252251
+    ],
+    "local_rest_position_cm": [
+      8.411660194,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 10,
+    "name": "l_lowleg_twist2_proc",
+    "parent": 3,
+    "parent_name": "l_lowleg",
+    "rest_position_cm": [
+      15.126586914,
+      32.326461792,
+      -3.609129906
+    ],
+    "rest_rotation_xyzw": [
+      -0.508469939,
+      0.501241148,
+      -0.437977314,
+      0.546252251
+    ],
+    "local_rest_position_cm": [
+      16.823320389,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 11,
+    "name": "l_lowleg_twist3_proc",
+    "parent": 3,
+    "parent_name": "l_lowleg",
+    "rest_position_cm": [
+      16.08439064,
+      24.01385498,
+      -4.46889925
+    ],
+    "rest_rotation_xyzw": [
+      -0.508469939,
+      0.501241148,
+      -0.437977314,
+      0.546252251
+    ],
+    "local_rest_position_cm": [
+      25.23497963,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 12,
+    "name": "l_lowleg_twist4_proc",
+    "parent": 3,
+    "parent_name": "l_lowleg",
+    "rest_position_cm": [
+      17.042196274,
+      15.701247215,
+      -5.328669071
+    ],
+    "rest_rotation_xyzw": [
+      -0.508469939,
+      0.501241148,
+      -0.437977314,
+      0.546252251
+    ],
+    "local_rest_position_cm": [
+      33.646640778,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 13,
+    "name": "l_upleg_twist0_proc",
+    "parent": 2,
+    "parent_name": "l_upleg",
+    "rest_position_cm": [
+      8.204649925,
+      90.558113098,
+      0.532572091
+    ],
+    "rest_rotation_xyzw": [
+      -0.515856922,
+      0.493308574,
+      -0.444140762,
+      0.541550815
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 14,
+    "name": "l_upleg_twist1_proc",
+    "parent": 2,
+    "parent_name": "l_upleg",
+    "rest_position_cm": [
+      9.456232071,
+      80.156509399,
+      -0.072968617
+    ],
+    "rest_rotation_xyzw": [
+      -0.515856922,
+      0.493308574,
+      -0.444140762,
+      0.541550815
+    ],
+    "local_rest_position_cm": [
+      10.492343903,
+      -0.19328171,
+      5.2e-08
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 15,
+    "name": "l_upleg_twist2_proc",
+    "parent": 2,
+    "parent_name": "l_upleg",
+    "rest_position_cm": [
+      10.707813263,
+      69.754898071,
+      -0.678509295
+    ],
+    "rest_rotation_xyzw": [
+      -0.515856922,
+      0.493308574,
+      -0.444140762,
+      0.541550815
+    ],
+    "local_rest_position_cm": [
+      20.984687805,
+      -0.38656342,
+      1.03e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 16,
+    "name": "l_upleg_twist3_proc",
+    "parent": 2,
+    "parent_name": "l_upleg",
+    "rest_position_cm": [
+      11.959395409,
+      59.353286743,
+      -1.284049988
+    ],
+    "rest_rotation_xyzw": [
+      -0.515856922,
+      0.493308574,
+      -0.444140762,
+      0.541550815
+    ],
+    "local_rest_position_cm": [
+      31.477031708,
+      -0.57984513,
+      1.55e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 17,
+    "name": "l_upleg_twist4_proc",
+    "parent": 2,
+    "parent_name": "l_upleg",
+    "rest_position_cm": [
+      13.210977554,
+      48.951675415,
+      -1.88959074
+    ],
+    "rest_rotation_xyzw": [
+      -0.515856922,
+      0.493308574,
+      -0.444140762,
+      0.541550815
+    ],
+    "local_rest_position_cm": [
+      41.96937561,
+      -0.773126841,
+      2.07e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 18,
+    "name": "r_upleg",
+    "parent": 1,
+    "parent_name": "root",
+    "rest_position_cm": [
+      -8.204649925,
+      90.558113098,
+      0.532572091
+    ],
+    "rest_rotation_xyzw": [
+      0.541550756,
+      0.444140762,
+      0.493308634,
+      0.515856922
+    ],
+    "local_rest_position_cm": [
+      -8.204649925,
+      -1.840580344,
+      0.532572091
+    ],
+    "local_rest_rotation_xyzw": [
+      0.541550756,
+      0.444140762,
+      0.493308634,
+      0.515856922
+    ]
+  },
+  {
+    "index": 19,
+    "name": "r_lowleg",
+    "parent": 18,
+    "parent_name": "r_upleg",
+    "rest_position_cm": [
+      -13.210974693,
+      48.951675415,
+      -1.889591098
+    ],
+    "rest_rotation_xyzw": [
+      0.546252191,
+      0.437977284,
+      0.501241207,
+      0.508469939
+    ],
+    "local_rest_position_cm": [
+      -41.96937561,
+      0.773126841,
+      -6.12e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.000137977,
+      0.002078018,
+      0.013162061,
+      0.999911189
+    ]
+  },
+  {
+    "index": 20,
+    "name": "r_foot",
+    "parent": 19,
+    "parent_name": "r_lowleg",
+    "rest_position_cm": [
+      -17.999998093,
+      7.388640404,
+      -6.188438416
+    ],
+    "rest_rotation_xyzw": [
+      0.546252191,
+      0.437977284,
+      0.501241207,
+      0.508469939
+    ],
+    "local_rest_position_cm": [
+      -42.058300018,
+      2e-09,
+      -3.86e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 21,
+    "name": "r_talocrural",
+    "parent": 20,
+    "parent_name": "r_foot",
+    "rest_position_cm": [
+      -18.000003815,
+      7.388592243,
+      -6.188443661
+    ],
+    "rest_rotation_xyzw": [
+      0.546252191,
+      0.437977284,
+      0.501241207,
+      0.508469939
+    ],
+    "local_rest_position_cm": [
+      -4.8974e-05,
+      -1e-09,
+      3.85e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 22,
+    "name": "r_subtalar",
+    "parent": 21,
+    "parent_name": "r_talocrural",
+    "rest_position_cm": [
+      -18.87874794,
+      3.99717927,
+      -5.650733471
+    ],
+    "rest_rotation_xyzw": [
+      0.70053637,
+      0.060696051,
+      0.708376944,
+      0.061375331
+    ],
+    "local_rest_position_cm": [
+      -3.396575689,
+      0.898902774,
+      -0.46717605
+    ],
+    "local_rest_rotation_xyzw": [
+      0.042845637,
+      0.039795868,
+      0.6030882,
+      0.795528233
+    ]
+  },
+  {
+    "index": 23,
+    "name": "r_transversetarsal",
+    "parent": 22,
+    "parent_name": "r_subtalar",
+    "rest_position_cm": [
+      -18.945732117,
+      5.047989845,
+      0.367450356
+    ],
+    "rest_rotation_xyzw": [
+      0.70053637,
+      0.060696051,
+      0.708376944,
+      0.061375331
+    ],
+    "local_rest_position_cm": [
+      6.109601021,
+      -0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 24,
+    "name": "r_ball",
+    "parent": 23,
+    "parent_name": "r_transversetarsal",
+    "rest_position_cm": [
+      -19.464954376,
+      2.082077503,
+      7.540588856
+    ],
+    "rest_rotation_xyzw": [
+      0.620662332,
+      0.005416502,
+      0.784029424,
+      -0.006842106
+    ],
+    "local_rest_position_cm": [
+      6.561383247,
+      4.156363964,
+      -0.439356059
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.000864065,
+      0.110326,
+      0.086844154,
+      0.990093708
+    ]
+  },
+  {
+    "index": 25,
+    "name": "r_lowleg_twist1_proc",
+    "parent": 19,
+    "parent_name": "r_lowleg",
+    "rest_position_cm": [
+      -14.168779373,
+      40.639068604,
+      -2.749360561
+    ],
+    "rest_rotation_xyzw": [
+      0.546252191,
+      0.437977284,
+      0.501241207,
+      0.508469939
+    ],
+    "local_rest_position_cm": [
+      -8.411660194,
+      0.0,
+      -7.7e-08
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 26,
+    "name": "r_lowleg_twist2_proc",
+    "parent": 19,
+    "parent_name": "r_lowleg",
+    "rest_position_cm": [
+      -15.126584053,
+      32.326461792,
+      -3.609130144
+    ],
+    "rest_rotation_xyzw": [
+      0.546252191,
+      0.437977284,
+      0.501241207,
+      0.508469939
+    ],
+    "local_rest_position_cm": [
+      -16.823320389,
+      1e-09,
+      -1.54e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 27,
+    "name": "r_lowleg_twist3_proc",
+    "parent": 19,
+    "parent_name": "r_lowleg",
+    "rest_position_cm": [
+      -16.084388733,
+      24.01385498,
+      -4.468899727
+    ],
+    "rest_rotation_xyzw": [
+      0.546252191,
+      0.437977284,
+      0.501241207,
+      0.508469939
+    ],
+    "local_rest_position_cm": [
+      -25.23497963,
+      1e-09,
+      -2.31e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 28,
+    "name": "r_lowleg_twist4_proc",
+    "parent": 19,
+    "parent_name": "r_lowleg",
+    "rest_position_cm": [
+      -17.042194366,
+      15.701246262,
+      -5.328669071
+    ],
+    "rest_rotation_xyzw": [
+      0.546252191,
+      0.437977284,
+      0.501241207,
+      0.508469939
+    ],
+    "local_rest_position_cm": [
+      -33.646640778,
+      1e-09,
+      -3.08e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 29,
+    "name": "r_upleg_twist0_proc",
+    "parent": 18,
+    "parent_name": "r_upleg",
+    "rest_position_cm": [
+      -8.204649925,
+      90.558113098,
+      0.532572091
+    ],
+    "rest_rotation_xyzw": [
+      0.541550756,
+      0.444140762,
+      0.493308634,
+      0.515856922
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 30,
+    "name": "r_upleg_twist1_proc",
+    "parent": 18,
+    "parent_name": "r_upleg",
+    "rest_position_cm": [
+      -9.456231117,
+      80.156509399,
+      -0.072968706
+    ],
+    "rest_rotation_xyzw": [
+      0.541550756,
+      0.444140762,
+      0.493308634,
+      0.515856922
+    ],
+    "local_rest_position_cm": [
+      -10.492343903,
+      0.19328171,
+      -1.53e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 31,
+    "name": "r_upleg_twist2_proc",
+    "parent": 18,
+    "parent_name": "r_upleg",
+    "rest_position_cm": [
+      -10.707812309,
+      69.754898071,
+      -0.678509533
+    ],
+    "rest_rotation_xyzw": [
+      0.541550756,
+      0.444140762,
+      0.493308634,
+      0.515856922
+    ],
+    "local_rest_position_cm": [
+      -20.984687805,
+      0.38656342,
+      -3.06e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 32,
+    "name": "r_upleg_twist3_proc",
+    "parent": 18,
+    "parent_name": "r_upleg",
+    "rest_position_cm": [
+      -11.959393501,
+      59.353282928,
+      -1.284050345
+    ],
+    "rest_rotation_xyzw": [
+      0.541550756,
+      0.444140762,
+      0.493308634,
+      0.515856922
+    ],
+    "local_rest_position_cm": [
+      -31.477031708,
+      0.57984513,
+      -4.59e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 33,
+    "name": "r_upleg_twist4_proc",
+    "parent": 18,
+    "parent_name": "r_upleg",
+    "rest_position_cm": [
+      -13.210974693,
+      48.951675415,
+      -1.889591098
+    ],
+    "rest_rotation_xyzw": [
+      0.541550756,
+      0.444140762,
+      0.493308634,
+      0.515856922
+    ],
+    "local_rest_position_cm": [
+      -41.96937561,
+      0.773126841,
+      -6.12e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 34,
+    "name": "c_spine0",
+    "parent": 1,
+    "parent_name": "root",
+    "rest_position_cm": [
+      0.0,
+      94.420692444,
+      -3.253567696
+    ],
+    "rest_rotation_xyzw": [
+      0.489931077,
+      0.509870112,
+      0.489931077,
+      0.509870112
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      2.021996021,
+      -3.253567696
+    ],
+    "local_rest_rotation_xyzw": [
+      0.489931077,
+      0.509870112,
+      0.489931077,
+      0.509870112
+    ]
+  },
+  {
+    "index": 35,
+    "name": "c_spine1",
+    "parent": 34,
+    "parent_name": "c_spine0",
+    "rest_position_cm": [
+      0.0,
+      105.461875916,
+      -2.149760008
+    ],
+    "rest_rotation_xyzw": [
+      0.489931077,
+      0.509870112,
+      0.489931077,
+      0.509870112
+    ],
+    "local_rest_position_cm": [
+      10.988397598,
+      1.543143749,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 36,
+    "name": "c_spine2",
+    "parent": 35,
+    "parent_name": "c_spine1",
+    "rest_position_cm": [
+      0.0,
+      116.398643494,
+      -4.745058537
+    ],
+    "rest_rotation_xyzw": [
+      0.489931077,
+      0.509870112,
+      0.489931077,
+      0.509870112
+    ],
+    "local_rest_position_cm": [
+      11.031540871,
+      -2.157184839,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 37,
+    "name": "c_spine3",
+    "parent": 36,
+    "parent_name": "c_spine2",
+    "rest_position_cm": [
+      0.0,
+      134.831710815,
+      -3.713008642
+    ],
+    "rest_rotation_xyzw": [
+      0.489931077,
+      0.509870112,
+      0.489931077,
+      0.509870112
+    ],
+    "local_rest_position_cm": [
+      18.377258301,
+      1.766158223,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 38,
+    "name": "r_clavicle",
+    "parent": 37,
+    "parent_name": "c_spine3",
+    "rest_position_cm": [
+      -2.821779966,
+      140.550994873,
+      6.356182575
+    ],
+    "rest_rotation_xyzw": [
+      0.668272614,
+      0.174168229,
+      0.226770625,
+      -0.686769426
+    ],
+    "local_rest_position_cm": [
+      5.313288212,
+      10.289214134,
+      -2.821779966
+    ],
+    "local_rest_rotation_xyzw": [
+      0.64690876,
+      0.22266081,
+      0.707495034,
+      0.177149475
+    ]
+  },
+  {
+    "index": 39,
+    "name": "r_uparm",
+    "parent": 38,
+    "parent_name": "r_clavicle",
+    "rest_position_cm": [
+      -17.586101532,
+      141.940002441,
+      -3.215975046
+    ],
+    "rest_rotation_xyzw": [
+      0.783293009,
+      0.331534803,
+      -0.234202713,
+      -0.470835239
+    ],
+    "local_rest_position_cm": [
+      -17.65051651,
+      -0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.107322343,
+      -0.479822516,
+      0.182483971,
+      0.851441026
+    ]
+  },
+  {
+    "index": 40,
+    "name": "r_lowarm",
+    "parent": 39,
+    "parent_name": "r_uparm",
+    "rest_position_cm": [
+      -34.789699554,
+      122.922996521,
+      -1.852444887
+    ],
+    "rest_rotation_xyzw": [
+      0.843368292,
+      0.088000707,
+      -0.369812399,
+      -0.379769087
+    ],
+    "local_rest_position_cm": [
+      -25.680093765,
+      0.046335962,
+      -0.000328881
+    ],
+    "local_rest_rotation_xyzw": [
+      0.002378624,
+      -0.007679483,
+      0.295853376,
+      0.95519954
+    ]
+  },
+  {
+    "index": 41,
+    "name": "r_wrist_twist",
+    "parent": 40,
+    "parent_name": "r_lowarm",
+    "rest_position_cm": [
+      -53.986415863,
+      111.331336975,
+      13.184833527
+    ],
+    "rest_rotation_xyzw": [
+      0.13207826,
+      -0.280725449,
+      -0.31582728,
+      -0.896661401
+    ],
+    "local_rest_position_cm": [
+      -27.000001907,
+      1.588e-06,
+      -1.89e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.837665379,
+      -0.031996854,
+      0.036722861,
+      0.544007719
+    ]
+  },
+  {
+    "index": 42,
+    "name": "r_wrist",
+    "parent": 41,
+    "parent_name": "r_wrist_twist",
+    "rest_position_cm": [
+      -53.986415863,
+      111.331336975,
+      13.184833527
+    ],
+    "rest_rotation_xyzw": [
+      0.13207826,
+      -0.280725449,
+      -0.31582728,
+      -0.896661401
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 43,
+    "name": "r_pinky0",
+    "parent": 42,
+    "parent_name": "r_wrist",
+    "rest_position_cm": [
+      -55.563037872,
+      108.570053101,
+      12.618497849
+    ],
+    "rest_rotation_xyzw": [
+      0.264033735,
+      -0.0829449,
+      -0.398809969,
+      -0.874275088
+    ],
+    "local_rest_position_cm": [
+      -2.040412426,
+      -1.070484161,
+      -2.263170958
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.207035989,
+      -0.140342847,
+      0.018311802,
+      0.968041658
+    ]
+  },
+  {
+    "index": 44,
+    "name": "r_pinky1",
+    "parent": 43,
+    "parent_name": "r_pinky0",
+    "rest_position_cm": [
+      -58.613079071,
+      105.586677551,
+      14.242201805
+    ],
+    "rest_rotation_xyzw": [
+      0.182461083,
+      -0.129889578,
+      -0.412949681,
+      -0.882784903
+    ],
+    "local_rest_position_cm": [
+      -4.565054417,
+      -9.9823e-05,
+      0.000219403
+    ],
+    "local_rest_rotation_xyzw": [
+      0.091113023,
+      0.004071365,
+      0.028129224,
+      0.99543488
+    ]
+  },
+  {
+    "index": 45,
+    "name": "r_pinky2",
+    "parent": 44,
+    "parent_name": "r_pinky1",
+    "rest_position_cm": [
+      -60.533699036,
+      103.491989136,
+      15.409604073
+    ],
+    "rest_rotation_xyzw": [
+      0.199349433,
+      -0.073803566,
+      -0.413231552,
+      -0.88546741
+    ],
+    "local_rest_position_cm": [
+      -3.072344542,
+      -0.000308953,
+      -0.000253018
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.037616652,
+      -0.042937703,
+      -0.013286049,
+      0.998280942
+    ]
+  },
+  {
+    "index": 46,
+    "name": "r_pinky3",
+    "parent": 45,
+    "parent_name": "r_pinky2",
+    "rest_position_cm": [
+      -61.849098206,
+      102.065994263,
+      16.009803772
+    ],
+    "rest_rotation_xyzw": [
+      0.220571324,
+      -0.112710275,
+      -0.381494641,
+      -0.890565276
+    ],
+    "local_rest_position_cm": [
+      -2.030761719,
+      0.000389261,
+      0.000343401
+    ],
+    "local_rest_rotation_xyzw": [
+      0.000644751,
+      0.049170665,
+      -0.024018826,
+      0.99850136
+    ]
+  },
+  {
+    "index": 47,
+    "name": "r_pinky_null",
+    "parent": 46,
+    "parent_name": "r_pinky3",
+    "rest_position_cm": [
+      -63.243198395,
+      100.780990601,
+      16.762504578
+    ],
+    "rest_rotation_xyzw": [
+      0.220571309,
+      -0.112710282,
+      -0.381494641,
+      -0.890565276
+    ],
+    "local_rest_position_cm": [
+      -2.039925814,
+      -0.000317204,
+      -0.000253457
+    ],
+    "local_rest_rotation_xyzw": [
+      1.1e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 48,
+    "name": "r_ring1",
+    "parent": 42,
+    "parent_name": "r_wrist",
+    "rest_position_cm": [
+      -59.027297974,
+      106.331993103,
+      16.253503799
+    ],
+    "rest_rotation_xyzw": [
+      0.125522614,
+      -0.157246575,
+      -0.388427675,
+      -0.899244964
+    ],
+    "local_rest_position_cm": [
+      -7.502427101,
+      -0.781418324,
+      -1.709877014
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.05315936,
+      -0.123103395,
+      0.049813487,
+      0.989716232
+    ]
+  },
+  {
+    "index": 49,
+    "name": "r_ring2",
+    "parent": 48,
+    "parent_name": "r_ring1",
+    "rest_position_cm": [
+      -61.557296753,
+      103.761993408,
+      17.736604691
+    ],
+    "rest_rotation_xyzw": [
+      0.153716773,
+      -0.142294392,
+      -0.398943096,
+      -0.892730594
+    ],
+    "local_rest_position_cm": [
+      -3.89940834,
+      0.000138552,
+      0.000102217
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.033632521,
+      -0.00278985,
+      0.005676024,
+      0.999414265
+    ]
+  },
+  {
+    "index": 50,
+    "name": "r_ring3",
+    "parent": 49,
+    "parent_name": "r_ring2",
+    "rest_position_cm": [
+      -63.261196136,
+      101.984992981,
+      18.737703323
+    ],
+    "rest_rotation_xyzw": [
+      0.171909019,
+      -0.163003117,
+      -0.372311473,
+      -0.897363603
+    ],
+    "local_rest_position_cm": [
+      -2.657669067,
+      -0.00025974,
+      -0.000122016
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.003477456,
+      0.029179456,
+      -0.02502854,
+      0.999254763
+    ]
+  },
+  {
+    "index": 51,
+    "name": "r_ring_null",
+    "parent": 50,
+    "parent_name": "r_ring3",
+    "rest_position_cm": [
+      -64.744796753,
+      100.628990173,
+      19.669504166
+    ],
+    "rest_rotation_xyzw": [
+      0.17190899,
+      -0.163003132,
+      -0.372311473,
+      -0.897363603
+    ],
+    "local_rest_position_cm": [
+      -2.215413332,
+      0.000166595,
+      0.000147836
+    ],
+    "local_rest_rotation_xyzw": [
+      2.1e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 52,
+    "name": "r_middle1",
+    "parent": 42,
+    "parent_name": "r_wrist",
+    "rest_position_cm": [
+      -58.923599243,
+      107.089996338,
+      18.187503815
+    ],
+    "rest_rotation_xyzw": [
+      0.109043553,
+      -0.237799734,
+      -0.3707923,
+      -0.891108215
+    ],
+    "local_rest_position_cm": [
+      -8.197638512,
+      -0.382649511,
+      0.209325463
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.009066325,
+      -0.05146559,
+      0.051835746,
+      0.997287393
+    ]
+  },
+  {
+    "index": 53,
+    "name": "r_middle2",
+    "parent": 52,
+    "parent_name": "r_middle1",
+    "rest_position_cm": [
+      -61.550395966,
+      104.475990295,
+      20.353904724
+    ],
+    "rest_rotation_xyzw": [
+      0.117887773,
+      -0.22950089,
+      -0.372149348,
+      -0.891592205
+    ],
+    "local_rest_position_cm": [
+      -4.292593956,
+      7.2188e-05,
+      3.8936e-05
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.011228235,
+      -0.004378874,
+      -0.001978267,
+      0.999925435
+    ]
+  },
+  {
+    "index": 54,
+    "name": "r_middle3",
+    "parent": 53,
+    "parent_name": "r_middle2",
+    "rest_position_cm": [
+      -63.251998901,
+      102.796989441,
+      21.723104477
+    ],
+    "rest_rotation_xyzw": [
+      0.167533711,
+      -0.200519606,
+      -0.295807838,
+      -0.918815613
+    ],
+    "local_rest_position_cm": [
+      -2.754848957,
+      6.4967e-05,
+      9.3204e-05
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.034319542,
+      -0.004611836,
+      -0.093007006,
+      0.995063126
+    ]
+  },
+  {
+    "index": 55,
+    "name": "r_middle_null",
+    "parent": 54,
+    "parent_name": "r_middle3",
+    "rest_position_cm": [
+      -65.000900269,
+      101.677993774,
+      22.821403503
+    ],
+    "rest_rotation_xyzw": [
+      0.167533711,
+      -0.200519606,
+      -0.295807838,
+      -0.918815613
+    ],
+    "local_rest_position_cm": [
+      -2.348845482,
+      -1.0192e-05,
+      -1.6543e-05
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 56,
+    "name": "r_index1",
+    "parent": 42,
+    "parent_name": "r_wrist",
+    "rest_position_cm": [
+      -57.72359848,
+      107.610992432,
+      19.998804092
+    ],
+    "rest_rotation_xyzw": [
+      0.086251073,
+      -0.278780133,
+      -0.348011941,
+      -0.890915334
+    ],
+    "local_rest_position_cm": [
+      -8.23269558,
+      -0.860245824,
+      2.391737461
+    ],
+    "local_rest_rotation_xyzw": [
+      0.030683089,
+      -0.018855589,
+      0.04328144,
+      0.998413622
+    ]
+  },
+  {
+    "index": 57,
+    "name": "r_index2",
+    "parent": 56,
+    "parent_name": "r_index1",
+    "rest_position_cm": [
+      -60.008197784,
+      105.441993713,
+      22.11050415
+    ],
+    "rest_rotation_xyzw": [
+      0.105857424,
+      -0.263625652,
+      -0.358639568,
+      -0.889198184
+    ],
+    "local_rest_position_cm": [
+      -3.792523623,
+      0.000412523,
+      0.00013638
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.02585241,
+      -0.007116059,
+      0.003292942,
+      0.999635041
+    ]
+  },
+  {
+    "index": 58,
+    "name": "r_index3",
+    "parent": 57,
+    "parent_name": "r_index2",
+    "rest_position_cm": [
+      -61.475498199,
+      104.026992798,
+      23.434404373
+    ],
+    "rest_rotation_xyzw": [
+      0.129059985,
+      -0.225285053,
+      -0.300583154,
+      -0.917736292
+    ],
+    "local_rest_position_cm": [
+      -2.430618286,
+      -0.000435219,
+      -0.000243067
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.016056001,
+      -0.027148718,
+      -0.072033994,
+      0.99690336
+    ]
+  },
+  {
+    "index": 59,
+    "name": "r_index_null",
+    "parent": 58,
+    "parent_name": "r_index3",
+    "rest_position_cm": [
+      -62.999095917,
+      102.979995728,
+      24.476804733
+    ],
+    "rest_rotation_xyzw": [
+      0.12905997,
+      -0.225285053,
+      -0.300583124,
+      -0.917736292
+    ],
+    "local_rest_position_cm": [
+      -2.12230134,
+      0.000504676,
+      0.000240276
+    ],
+    "local_rest_rotation_xyzw": [
+      2e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 60,
+    "name": "r_thumb0",
+    "parent": 42,
+    "parent_name": "r_wrist",
+    "rest_position_cm": [
+      -53.119197845,
+      110.48299408,
+      14.514104843
+    ],
+    "rest_rotation_xyzw": [
+      -0.091501437,
+      -0.729517877,
+      -0.09176483,
+      -0.671573102
+    ],
+    "local_rest_position_cm": [
+      -0.640144527,
+      -1.284130692,
+      1.086248875
+    ],
+    "local_rest_rotation_xyzw": [
+      0.375386924,
+      0.424584061,
+      -0.007778885,
+      0.8238644
+    ]
+  },
+  {
+    "index": 61,
+    "name": "r_thumb1",
+    "parent": 60,
+    "parent_name": "r_thumb0",
+    "rest_position_cm": [
+      -52.917297363,
+      109.844993591,
+      16.907505035
+    ],
+    "rest_rotation_xyzw": [
+      -0.351784229,
+      -0.726885736,
+      0.015393218,
+      -0.589616895
+    ],
+    "local_rest_position_cm": [
+      -2.485190392,
+      9.4235e-05,
+      1.6738e-05
+    ],
+    "local_rest_rotation_xyzw": [
+      0.260230213,
+      0.02433092,
+      0.125678033,
+      0.957023144
+    ]
+  },
+  {
+    "index": 62,
+    "name": "r_thumb2",
+    "parent": 61,
+    "parent_name": "r_thumb1",
+    "rest_position_cm": [
+      -52.731296539,
+      108.240997314,
+      19.729604721
+    ],
+    "rest_rotation_xyzw": [
+      -0.237227157,
+      -0.705109715,
+      0.031762153,
+      -0.667483926
+    ],
+    "local_rest_position_cm": [
+      -3.251409054,
+      -0.000188884,
+      0.000142901
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.082703643,
+      -0.076961681,
+      -0.084062226,
+      0.990035653
+    ]
+  },
+  {
+    "index": 63,
+    "name": "r_thumb3",
+    "parent": 62,
+    "parent_name": "r_thumb2",
+    "rest_position_cm": [
+      -52.743598938,
+      107.253997803,
+      22.961503983
+    ],
+    "rest_rotation_xyzw": [
+      -0.252203673,
+      -0.754513621,
+      0.113883749,
+      -0.595090747
+    ],
+    "local_rest_position_cm": [
+      -3.379274845,
+      0.0001957,
+      -0.000141115
+    ],
+    "local_rest_rotation_xyzw": [
+      0.083505772,
+      0.065015689,
+      -0.058274075,
+      0.992675126
+    ]
+  },
+  {
+    "index": 64,
+    "name": "r_thumb_null",
+    "parent": 63,
+    "parent_name": "r_thumb3",
+    "rest_position_cm": [
+      -52.324699402,
+      106.629997253,
+      25.394104004
+    ],
+    "rest_rotation_xyzw": [
+      -0.252203673,
+      -0.754513621,
+      0.113883749,
+      -0.595090747
+    ],
+    "local_rest_position_cm": [
+      -2.546055079,
+      -9.0516e-05,
+      8.0892e-05
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 65,
+    "name": "r_lowarm_twist1_proc",
+    "parent": 40,
+    "parent_name": "r_lowarm",
+    "rest_position_cm": [
+      -38.629043579,
+      120.604667664,
+      1.155010581
+    ],
+    "rest_rotation_xyzw": [
+      0.843368292,
+      0.088000678,
+      -0.369812399,
+      -0.379769146
+    ],
+    "local_rest_position_cm": [
+      -5.400000572,
+      1.162e-06,
+      -9.37e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      7.3e-08,
+      -0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 66,
+    "name": "r_lowarm_twist2_proc",
+    "parent": 40,
+    "parent_name": "r_lowarm",
+    "rest_position_cm": [
+      -42.468387604,
+      118.286331177,
+      4.162466526
+    ],
+    "rest_rotation_xyzw": [
+      0.843368292,
+      0.088000678,
+      -0.369812399,
+      -0.379769146
+    ],
+    "local_rest_position_cm": [
+      -10.800001144,
+      1.1e-07,
+      1.033e-06
+    ],
+    "local_rest_rotation_xyzw": [
+      7.3e-08,
+      -0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 67,
+    "name": "r_lowarm_twist3_proc",
+    "parent": 40,
+    "parent_name": "r_lowarm",
+    "rest_position_cm": [
+      -46.307727814,
+      115.968002319,
+      7.169922352
+    ],
+    "rest_rotation_xyzw": [
+      0.843368292,
+      0.088000678,
+      -0.369812399,
+      -0.379769146
+    ],
+    "local_rest_position_cm": [
+      -16.199998856,
+      -1.617e-06,
+      2.63e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      7.3e-08,
+      -0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 68,
+    "name": "r_lowarm_twist4_proc",
+    "parent": 40,
+    "parent_name": "r_lowarm",
+    "rest_position_cm": [
+      -50.147068024,
+      113.649665833,
+      10.177376747
+    ],
+    "rest_rotation_xyzw": [
+      0.843368292,
+      0.088000678,
+      -0.369812399,
+      -0.379769146
+    ],
+    "local_rest_position_cm": [
+      -21.600000381,
+      2.809e-06,
+      -2.054e-06
+    ],
+    "local_rest_rotation_xyzw": [
+      7.3e-08,
+      -0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 69,
+    "name": "r_uparm_twist0_proc",
+    "parent": 39,
+    "parent_name": "r_uparm",
+    "rest_position_cm": [
+      -17.586101532,
+      141.940002441,
+      -3.215975046
+    ],
+    "rest_rotation_xyzw": [
+      0.783293009,
+      0.331534803,
+      -0.234202713,
+      -0.470835268
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      1.5e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 70,
+    "name": "r_uparm_twist1_proc",
+    "parent": 39,
+    "parent_name": "r_uparm",
+    "rest_position_cm": [
+      -21.887001038,
+      137.185745239,
+      -2.875092506
+    ],
+    "rest_rotation_xyzw": [
+      0.783293009,
+      0.331534803,
+      -0.234202713,
+      -0.470835268
+    ],
+    "local_rest_position_cm": [
+      -6.420023441,
+      0.01158399,
+      -8.222e-05
+    ],
+    "local_rest_rotation_xyzw": [
+      1.5e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 71,
+    "name": "r_uparm_twist2_proc",
+    "parent": 39,
+    "parent_name": "r_uparm",
+    "rest_position_cm": [
+      -26.187902451,
+      132.431503296,
+      -2.534209967
+    ],
+    "rest_rotation_xyzw": [
+      0.783293009,
+      0.331534803,
+      -0.234202713,
+      -0.470835268
+    ],
+    "local_rest_position_cm": [
+      -12.840046883,
+      0.023167981,
+      -0.000164441
+    ],
+    "local_rest_rotation_xyzw": [
+      1.5e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 72,
+    "name": "r_uparm_twist3_proc",
+    "parent": 39,
+    "parent_name": "r_uparm",
+    "rest_position_cm": [
+      -30.488801956,
+      127.677246094,
+      -2.193327427
+    ],
+    "rest_rotation_xyzw": [
+      0.783293009,
+      0.331534803,
+      -0.234202713,
+      -0.470835268
+    ],
+    "local_rest_position_cm": [
+      -19.260070801,
+      0.03475197,
+      -0.000246661
+    ],
+    "local_rest_rotation_xyzw": [
+      1.5e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 73,
+    "name": "r_uparm_twist4_proc",
+    "parent": 39,
+    "parent_name": "r_uparm",
+    "rest_position_cm": [
+      -34.789699554,
+      122.922996521,
+      -1.852444887
+    ],
+    "rest_rotation_xyzw": [
+      0.783293009,
+      0.331534803,
+      -0.234202713,
+      -0.470835268
+    ],
+    "local_rest_position_cm": [
+      -25.680093765,
+      0.046335962,
+      -0.000328881
+    ],
+    "local_rest_rotation_xyzw": [
+      1.5e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 74,
+    "name": "l_clavicle",
+    "parent": 37,
+    "parent_name": "c_spine3",
+    "rest_position_cm": [
+      2.821779966,
+      140.550994873,
+      6.356182575
+    ],
+    "rest_rotation_xyzw": [
+      0.686769426,
+      0.226770625,
+      -0.174168229,
+      0.668272614
+    ],
+    "local_rest_position_cm": [
+      5.313288689,
+      10.289214134,
+      2.821779966
+    ],
+    "local_rest_rotation_xyzw": [
+      0.22266081,
+      -0.64690876,
+      -0.177149475,
+      0.707495034
+    ]
+  },
+  {
+    "index": 75,
+    "name": "l_uparm",
+    "parent": 74,
+    "parent_name": "l_clavicle",
+    "rest_position_cm": [
+      17.586101532,
+      141.940002441,
+      -3.215975046
+    ],
+    "rest_rotation_xyzw": [
+      0.470835239,
+      -0.234202713,
+      -0.331534803,
+      0.783293009
+    ],
+    "local_rest_position_cm": [
+      17.65051651,
+      -0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.107322343,
+      -0.479822516,
+      0.182483971,
+      0.851441026
+    ]
+  },
+  {
+    "index": 76,
+    "name": "l_lowarm",
+    "parent": 75,
+    "parent_name": "l_uparm",
+    "rest_position_cm": [
+      34.789699554,
+      122.922996521,
+      -1.852444887
+    ],
+    "rest_rotation_xyzw": [
+      0.379769087,
+      -0.369812399,
+      -0.0880007,
+      0.843368292
+    ],
+    "local_rest_position_cm": [
+      25.680093765,
+      -0.046335962,
+      0.000328881
+    ],
+    "local_rest_rotation_xyzw": [
+      0.002378625,
+      -0.007679482,
+      0.295853376,
+      0.95519954
+    ]
+  },
+  {
+    "index": 77,
+    "name": "l_wrist_twist",
+    "parent": 76,
+    "parent_name": "l_lowarm",
+    "rest_position_cm": [
+      53.986415863,
+      111.331336975,
+      13.184832573
+    ],
+    "rest_rotation_xyzw": [
+      0.896661401,
+      -0.31582728,
+      0.280725449,
+      0.13207826
+    ],
+    "local_rest_position_cm": [
+      27.000001907,
+      -1.938e-06,
+      4.88e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      0.837665379,
+      -0.031996854,
+      0.036722861,
+      0.544007719
+    ]
+  },
+  {
+    "index": 78,
+    "name": "l_wrist",
+    "parent": 77,
+    "parent_name": "l_wrist_twist",
+    "rest_position_cm": [
+      53.986415863,
+      111.331336975,
+      13.184832573
+    ],
+    "rest_rotation_xyzw": [
+      0.896661401,
+      -0.31582728,
+      0.280725449,
+      0.13207826
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 79,
+    "name": "l_pinky0",
+    "parent": 78,
+    "parent_name": "l_wrist",
+    "rest_position_cm": [
+      55.563037872,
+      108.570053101,
+      12.618497849
+    ],
+    "rest_rotation_xyzw": [
+      0.874275088,
+      -0.398809969,
+      0.0829449,
+      0.264033735
+    ],
+    "local_rest_position_cm": [
+      2.040412188,
+      1.070483685,
+      2.263170719
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.207035989,
+      -0.140342847,
+      0.018311802,
+      0.968041658
+    ]
+  },
+  {
+    "index": 80,
+    "name": "l_pinky1",
+    "parent": 79,
+    "parent_name": "l_pinky0",
+    "rest_position_cm": [
+      58.613079071,
+      105.586677551,
+      14.242201805
+    ],
+    "rest_rotation_xyzw": [
+      0.882784903,
+      -0.412949681,
+      0.129889578,
+      0.182461083
+    ],
+    "local_rest_position_cm": [
+      4.565054417,
+      9.9823e-05,
+      -0.000219403
+    ],
+    "local_rest_rotation_xyzw": [
+      0.091113023,
+      0.004071365,
+      0.028129224,
+      0.99543488
+    ]
+  },
+  {
+    "index": 81,
+    "name": "l_pinky2",
+    "parent": 80,
+    "parent_name": "l_pinky1",
+    "rest_position_cm": [
+      60.533725739,
+      103.492492676,
+      15.409649849
+    ],
+    "rest_rotation_xyzw": [
+      0.88546741,
+      -0.413231552,
+      0.073803566,
+      0.199349433
+    ],
+    "local_rest_position_cm": [
+      3.072041035,
+      1.3e-08,
+      -3.4e-08
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.037616652,
+      -0.042937703,
+      -0.013286049,
+      0.998280942
+    ]
+  },
+  {
+    "index": 82,
+    "name": "l_pinky3",
+    "parent": 81,
+    "parent_name": "l_pinky2",
+    "rest_position_cm": [
+      61.849063873,
+      102.065856934,
+      16.00976181
+    ],
+    "rest_rotation_xyzw": [
+      0.890565276,
+      -0.381494641,
+      0.112710275,
+      0.220571324
+    ],
+    "local_rest_position_cm": [
+      2.03113842,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.000644751,
+      0.049170665,
+      -0.024018826,
+      0.99850136
+    ]
+  },
+  {
+    "index": 83,
+    "name": "l_pinky_null",
+    "parent": 82,
+    "parent_name": "l_pinky3",
+    "rest_position_cm": [
+      63.243209839,
+      100.781333923,
+      16.762493134
+    ],
+    "rest_rotation_xyzw": [
+      0.890565276,
+      -0.381494641,
+      0.112710275,
+      0.220571324
+    ],
+    "local_rest_position_cm": [
+      2.039669752,
+      -0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 84,
+    "name": "l_ring1",
+    "parent": 78,
+    "parent_name": "l_wrist",
+    "rest_position_cm": [
+      59.0272789,
+      106.331993103,
+      16.253541946
+    ],
+    "rest_rotation_xyzw": [
+      0.899244964,
+      -0.388427675,
+      0.157246575,
+      0.125522614
+    ],
+    "local_rest_position_cm": [
+      7.502435207,
+      0.7814309,
+      1.709837675
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.05315936,
+      -0.123103395,
+      0.049813487,
+      0.989716232
+    ]
+  },
+  {
+    "index": 85,
+    "name": "l_ring2",
+    "parent": 84,
+    "parent_name": "l_ring1",
+    "rest_position_cm": [
+      61.557327271,
+      103.761734009,
+      17.736639023
+    ],
+    "rest_rotation_xyzw": [
+      0.892730594,
+      -0.398943096,
+      0.142294377,
+      0.153716773
+    ],
+    "local_rest_position_cm": [
+      3.899610281,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.033632521,
+      -0.00278985,
+      0.005676024,
+      0.999414265
+    ]
+  },
+  {
+    "index": 86,
+    "name": "l_ring3",
+    "parent": 85,
+    "parent_name": "l_ring2",
+    "rest_position_cm": [
+      63.261196136,
+      101.985168457,
+      18.73768425
+    ],
+    "rest_rotation_xyzw": [
+      0.897363603,
+      -0.372311473,
+      0.163003117,
+      0.171909019
+    ],
+    "local_rest_position_cm": [
+      2.657339811,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.003477456,
+      0.029179456,
+      -0.02502854,
+      0.999254763
+    ]
+  },
+  {
+    "index": 87,
+    "name": "l_ring_null",
+    "parent": 86,
+    "parent_name": "l_ring3",
+    "rest_position_cm": [
+      64.744827271,
+      100.628875732,
+      19.669466019
+    ],
+    "rest_rotation_xyzw": [
+      0.897363603,
+      -0.372311473,
+      0.163003117,
+      0.171909019
+    ],
+    "local_rest_position_cm": [
+      2.215607882,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 88,
+    "name": "l_middle1",
+    "parent": 78,
+    "parent_name": "l_wrist",
+    "rest_position_cm": [
+      58.923561096,
+      107.089805603,
+      18.187520981
+    ],
+    "rest_rotation_xyzw": [
+      0.891108215,
+      -0.3707923,
+      0.237799734,
+      0.109043553
+    ],
+    "local_rest_position_cm": [
+      8.197717667,
+      0.382815659,
+      -0.209277093
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.009066325,
+      -0.05146559,
+      0.051835746,
+      0.997287393
+    ]
+  },
+  {
+    "index": 89,
+    "name": "l_middle2",
+    "parent": 88,
+    "parent_name": "l_middle1",
+    "rest_position_cm": [
+      61.550388336,
+      104.47567749,
+      20.353942871
+    ],
+    "rest_rotation_xyzw": [
+      0.891592205,
+      -0.372149348,
+      0.22950089,
+      0.117887773
+    ],
+    "local_rest_position_cm": [
+      4.29269886,
+      -0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.011228235,
+      -0.004378874,
+      -0.001978267,
+      0.999925435
+    ]
+  },
+  {
+    "index": 90,
+    "name": "l_middle3",
+    "parent": 89,
+    "parent_name": "l_middle2",
+    "rest_position_cm": [
+      63.252040863,
+      102.796531677,
+      21.723117828
+    ],
+    "rest_rotation_xyzw": [
+      0.918815613,
+      -0.295807838,
+      0.200519606,
+      0.167533711
+    ],
+    "local_rest_position_cm": [
+      2.754958391,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.034319542,
+      -0.004611836,
+      -0.093007006,
+      0.995063126
+    ]
+  },
+  {
+    "index": 91,
+    "name": "l_middle_null",
+    "parent": 90,
+    "parent_name": "l_middle3",
+    "rest_position_cm": [
+      65.000930786,
+      101.67755127,
+      22.821424484
+    ],
+    "rest_rotation_xyzw": [
+      0.918815613,
+      -0.295807838,
+      0.200519606,
+      0.167533711
+    ],
+    "local_rest_position_cm": [
+      2.348831177,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 92,
+    "name": "l_index1",
+    "parent": 78,
+    "parent_name": "l_wrist",
+    "rest_position_cm": [
+      57.723644257,
+      107.611083984,
+      19.998802185
+    ],
+    "rest_rotation_xyzw": [
+      0.890915334,
+      -0.348011941,
+      0.278780133,
+      0.086251073
+    ],
+    "local_rest_position_cm": [
+      8.232680321,
+      0.860145628,
+      -2.391754627
+    ],
+    "local_rest_rotation_xyzw": [
+      0.030683089,
+      -0.018855589,
+      0.04328144,
+      0.998413622
+    ]
+  },
+  {
+    "index": 93,
+    "name": "l_index2",
+    "parent": 92,
+    "parent_name": "l_index1",
+    "rest_position_cm": [
+      60.008152008,
+      105.441612244,
+      22.110488892
+    ],
+    "rest_rotation_xyzw": [
+      0.889198184,
+      -0.358639568,
+      0.263625652,
+      0.105857424
+    ],
+    "local_rest_position_cm": [
+      3.792730093,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.02585241,
+      -0.007116059,
+      0.003292942,
+      0.999635041
+    ]
+  },
+  {
+    "index": 94,
+    "name": "l_index3",
+    "parent": 93,
+    "parent_name": "l_index2",
+    "rest_position_cm": [
+      61.475505829,
+      104.027168274,
+      23.434453964
+    ],
+    "rest_rotation_xyzw": [
+      0.917736292,
+      -0.300583154,
+      0.225285053,
+      0.129059985
+    ],
+    "local_rest_position_cm": [
+      2.43036437,
+      -0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.016056001,
+      -0.027148718,
+      -0.072033994,
+      0.99690336
+    ]
+  },
+  {
+    "index": 95,
+    "name": "l_index_null",
+    "parent": 94,
+    "parent_name": "l_index3",
+    "rest_position_cm": [
+      62.999076843,
+      102.979545593,
+      24.476833344
+    ],
+    "rest_rotation_xyzw": [
+      0.917736292,
+      -0.300583154,
+      0.225285053,
+      0.129059985
+    ],
+    "local_rest_position_cm": [
+      2.12257719,
+      -0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 96,
+    "name": "l_thumb0",
+    "parent": 78,
+    "parent_name": "l_wrist",
+    "rest_position_cm": [
+      53.11920166,
+      110.483276367,
+      14.514070511
+    ],
+    "rest_rotation_xyzw": [
+      0.671573102,
+      -0.09176483,
+      0.729517877,
+      -0.091501437
+    ],
+    "local_rest_position_cm": [
+      0.639986455,
+      1.283910155,
+      -1.08633852
+    ],
+    "local_rest_rotation_xyzw": [
+      0.375386924,
+      0.424584061,
+      -0.007778885,
+      0.8238644
+    ]
+  },
+  {
+    "index": 97,
+    "name": "l_thumb1",
+    "parent": 96,
+    "parent_name": "l_thumb0",
+    "rest_position_cm": [
+      52.917312622,
+      109.845169067,
+      16.907510757
+    ],
+    "rest_rotation_xyzw": [
+      0.589616895,
+      0.015393218,
+      0.726885736,
+      -0.351784229
+    ],
+    "local_rest_position_cm": [
+      2.485255957,
+      -0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.260230213,
+      0.02433092,
+      0.125678033,
+      0.957023144
+    ]
+  },
+  {
+    "index": 98,
+    "name": "l_thumb2",
+    "parent": 97,
+    "parent_name": "l_thumb1",
+    "rest_position_cm": [
+      52.731338501,
+      108.24143219,
+      19.729625702
+    ],
+    "rest_rotation_xyzw": [
+      0.667483926,
+      0.031762153,
+      0.705109715,
+      -0.237227157
+    ],
+    "local_rest_position_cm": [
+      3.251291037,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.082703643,
+      -0.076961681,
+      -0.084062226,
+      0.990035653
+    ]
+  },
+  {
+    "index": 99,
+    "name": "l_thumb3",
+    "parent": 98,
+    "parent_name": "l_thumb2",
+    "rest_position_cm": [
+      52.743583679,
+      107.254196167,
+      22.961490631
+    ],
+    "rest_rotation_xyzw": [
+      0.595090747,
+      0.113883749,
+      0.754513621,
+      -0.252203673
+    ],
+    "local_rest_position_cm": [
+      3.379309416,
+      -0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.083505772,
+      0.065015689,
+      -0.058274075,
+      0.992675126
+    ]
+  },
+  {
+    "index": 100,
+    "name": "l_thumb_null",
+    "parent": 99,
+    "parent_name": "l_thumb3",
+    "rest_position_cm": [
+      52.324710846,
+      106.630317688,
+      25.394096375
+    ],
+    "rest_rotation_xyzw": [
+      0.595090747,
+      0.113883749,
+      0.754513621,
+      -0.252203673
+    ],
+    "local_rest_position_cm": [
+      2.546025276,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 101,
+    "name": "l_lowarm_twist1_proc",
+    "parent": 76,
+    "parent_name": "l_lowarm",
+    "rest_position_cm": [
+      38.629043579,
+      120.604667664,
+      1.1550107
+    ],
+    "rest_rotation_xyzw": [
+      0.379769146,
+      -0.369812399,
+      -0.088000678,
+      0.843368292
+    ],
+    "local_rest_position_cm": [
+      5.400001049,
+      -1.487e-06,
+      1.222e-06
+    ],
+    "local_rest_rotation_xyzw": [
+      7.1e-08,
+      -0.0,
+      -0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 102,
+    "name": "l_lowarm_twist2_proc",
+    "parent": 76,
+    "parent_name": "l_lowarm",
+    "rest_position_cm": [
+      42.468387604,
+      118.286331177,
+      4.162466049
+    ],
+    "rest_rotation_xyzw": [
+      0.379769146,
+      -0.369812399,
+      -0.088000678,
+      0.843368292
+    ],
+    "local_rest_position_cm": [
+      10.800001144,
+      -4.41e-07,
+      -7.44e-07
+    ],
+    "local_rest_rotation_xyzw": [
+      7.1e-08,
+      -0.0,
+      -0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 103,
+    "name": "l_lowarm_twist3_proc",
+    "parent": 76,
+    "parent_name": "l_lowarm",
+    "rest_position_cm": [
+      46.307727814,
+      115.968002319,
+      7.169922352
+    ],
+    "rest_rotation_xyzw": [
+      0.379769146,
+      -0.369812399,
+      -0.088000678,
+      0.843368292
+    ],
+    "local_rest_position_cm": [
+      16.199998856,
+      1.279e-06,
+      2.9e-08
+    ],
+    "local_rest_rotation_xyzw": [
+      7.1e-08,
+      -0.0,
+      -0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 104,
+    "name": "l_lowarm_twist4_proc",
+    "parent": 76,
+    "parent_name": "l_lowarm",
+    "rest_position_cm": [
+      50.147071838,
+      113.649673462,
+      10.177377701
+    ],
+    "rest_rotation_xyzw": [
+      0.379769146,
+      -0.369812399,
+      -0.088000678,
+      0.843368292
+    ],
+    "local_rest_position_cm": [
+      21.599998474,
+      2.158e-06,
+      -2.041e-06
+    ],
+    "local_rest_rotation_xyzw": [
+      7.1e-08,
+      -0.0,
+      -0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 105,
+    "name": "l_uparm_twist0_proc",
+    "parent": 75,
+    "parent_name": "l_uparm",
+    "rest_position_cm": [
+      17.586101532,
+      141.940002441,
+      -3.215975046
+    ],
+    "rest_rotation_xyzw": [
+      0.470835268,
+      -0.234202713,
+      -0.331534803,
+      0.783293009
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      1.5e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 106,
+    "name": "l_uparm_twist1_proc",
+    "parent": 75,
+    "parent_name": "l_uparm",
+    "rest_position_cm": [
+      21.887001038,
+      137.185745239,
+      -2.875092506
+    ],
+    "rest_rotation_xyzw": [
+      0.470835268,
+      -0.234202713,
+      -0.331534803,
+      0.783293009
+    ],
+    "local_rest_position_cm": [
+      6.420023441,
+      -0.01158399,
+      8.222e-05
+    ],
+    "local_rest_rotation_xyzw": [
+      1.5e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 107,
+    "name": "l_uparm_twist2_proc",
+    "parent": 75,
+    "parent_name": "l_uparm",
+    "rest_position_cm": [
+      26.187902451,
+      132.431503296,
+      -2.534209967
+    ],
+    "rest_rotation_xyzw": [
+      0.470835268,
+      -0.234202713,
+      -0.331534803,
+      0.783293009
+    ],
+    "local_rest_position_cm": [
+      12.840046883,
+      -0.023167981,
+      0.000164441
+    ],
+    "local_rest_rotation_xyzw": [
+      1.5e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 108,
+    "name": "l_uparm_twist3_proc",
+    "parent": 75,
+    "parent_name": "l_uparm",
+    "rest_position_cm": [
+      30.488801956,
+      127.677246094,
+      -2.193327427
+    ],
+    "rest_rotation_xyzw": [
+      0.470835268,
+      -0.234202713,
+      -0.331534803,
+      0.783293009
+    ],
+    "local_rest_position_cm": [
+      19.260070801,
+      -0.03475197,
+      0.000246661
+    ],
+    "local_rest_rotation_xyzw": [
+      1.5e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 109,
+    "name": "l_uparm_twist4_proc",
+    "parent": 75,
+    "parent_name": "l_uparm",
+    "rest_position_cm": [
+      34.789699554,
+      122.922996521,
+      -1.852444887
+    ],
+    "rest_rotation_xyzw": [
+      0.470835268,
+      -0.234202713,
+      -0.331534803,
+      0.783293009
+    ],
+    "local_rest_position_cm": [
+      25.680093765,
+      -0.046335962,
+      0.000328881
+    ],
+    "local_rest_rotation_xyzw": [
+      1.5e-08,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 110,
+    "name": "c_neck",
+    "parent": 37,
+    "parent_name": "c_spine3",
+    "rest_position_cm": [
+      0.0,
+      144.191085815,
+      0.682787478
+    ],
+    "rest_rotation_xyzw": [
+      0.567504168,
+      0.421828151,
+      0.567504168,
+      0.421828151
+    ],
+    "local_rest_position_cm": [
+      9.176671982,
+      4.765460491,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.165373415,
+      0.986231029
+    ]
+  },
+  {
+    "index": 111,
+    "name": "c_neck_twist1_proc",
+    "parent": 110,
+    "parent_name": "c_neck",
+    "rest_position_cm": [
+      -0.0,
+      148.944992065,
+      2.113812208
+    ],
+    "rest_rotation_xyzw": [
+      0.567504168,
+      0.421828151,
+      0.567504168,
+      0.421828151
+    ],
+    "local_rest_position_cm": [
+      4.964628696,
+      -0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 112,
+    "name": "c_neck_twist0_proc",
+    "parent": 110,
+    "parent_name": "c_neck",
+    "rest_position_cm": [
+      0.0,
+      144.191085815,
+      0.682787478
+    ],
+    "rest_rotation_xyzw": [
+      0.567504168,
+      0.421828151,
+      0.567504168,
+      0.421828151
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 113,
+    "name": "c_head",
+    "parent": 110,
+    "parent_name": "c_neck",
+    "rest_position_cm": [
+      0.0,
+      153.698913574,
+      3.54483676
+    ],
+    "rest_rotation_xyzw": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "local_rest_position_cm": [
+      9.929257393,
+      -0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.0,
+      -0.0,
+      -0.145676017,
+      0.989332378
+    ]
+  },
+  {
+    "index": 114,
+    "name": "c_jaw",
+    "parent": 113,
+    "parent_name": "c_head",
+    "rest_position_cm": [
+      0.0,
+      155.498336792,
+      5.434187412
+    ],
+    "rest_rotation_xyzw": [
+      3e-08,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "local_rest_position_cm": [
+      1.799427867,
+      1.889350414,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.5,
+      -0.5,
+      -0.5,
+      0.5
+    ]
+  },
+  {
+    "index": 115,
+    "name": "c_teeth",
+    "parent": 114,
+    "parent_name": "c_jaw",
+    "rest_position_cm": [
+      -0.0,
+      154.601028442,
+      7.809177399
+    ],
+    "rest_rotation_xyzw": [
+      3e-08,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "local_rest_position_cm": [
+      -0.0,
+      -0.897311807,
+      2.374990225
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 116,
+    "name": "c_jaw_null",
+    "parent": 114,
+    "parent_name": "c_jaw",
+    "rest_position_cm": [
+      0.0,
+      151.201263428,
+      13.313735962
+    ],
+    "rest_rotation_xyzw": [
+      3e-08,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "local_rest_position_cm": [
+      0.0,
+      -4.297070026,
+      7.879549026
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 117,
+    "name": "c_tongue0",
+    "parent": 114,
+    "parent_name": "c_jaw",
+    "rest_position_cm": [
+      -0.0,
+      154.601028442,
+      5.481015682
+    ],
+    "rest_rotation_xyzw": [
+      -0.161178336,
+      -0.688492239,
+      0.161178336,
+      0.688492179
+    ],
+    "local_rest_position_cm": [
+      -0.0,
+      -0.89730835,
+      0.04682827
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.16117835,
+      -0.688492239,
+      0.16117835,
+      0.688492179
+    ]
+  },
+  {
+    "index": 118,
+    "name": "c_tongue1",
+    "parent": 117,
+    "parent_name": "c_tongue0",
+    "rest_position_cm": [
+      -9e-08,
+      155.08833313,
+      6.464774132
+    ],
+    "rest_rotation_xyzw": [
+      -0.126853034,
+      -0.6956352,
+      0.126853034,
+      0.69563514
+    ],
+    "local_rest_position_cm": [
+      1.097839236,
+      -0.0,
+      0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.0,
+      -0.0,
+      -0.04956799,
+      0.998770773
+    ]
+  },
+  {
+    "index": 119,
+    "name": "c_tongue2",
+    "parent": 118,
+    "parent_name": "c_tongue1",
+    "rest_position_cm": [
+      -2.71e-07,
+      155.853607178,
+      8.493302345
+    ],
+    "rest_rotation_xyzw": [
+      0.04717432,
+      -0.705531478,
+      -0.047174305,
+      0.705531418
+    ],
+    "local_rest_position_cm": [
+      2.168080568,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.0,
+      0.0,
+      -0.244629815,
+      0.969616532
+    ]
+  },
+  {
+    "index": 120,
+    "name": "c_tongue3",
+    "parent": 119,
+    "parent_name": "c_tongue2",
+    "rest_position_cm": [
+      -4.16e-07,
+      155.608642578,
+      10.316996574
+    ],
+    "rest_rotation_xyzw": [
+      0.146428794,
+      -0.691779315,
+      -0.146428779,
+      0.691779256
+    ],
+    "local_rest_position_cm": [
+      1.840073824,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      -0.141351789,
+      0.989959419
+    ]
+  },
+  {
+    "index": 121,
+    "name": "c_tongue4",
+    "parent": 120,
+    "parent_name": "c_tongue3",
+    "rest_position_cm": [
+      -4.89e-07,
+      155.171478271,
+      11.303389549
+    ],
+    "rest_rotation_xyzw": [
+      0.146428794,
+      -0.691779315,
+      -0.146428779,
+      0.691779256
+    ],
+    "local_rest_position_cm": [
+      1.078927517,
+      0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 122,
+    "name": "r_eye",
+    "parent": 113,
+    "parent_name": "c_head",
+    "rest_position_cm": [
+      -3.207805395,
+      162.531997681,
+      10.532650948
+    ],
+    "rest_rotation_xyzw": [
+      -3e-08,
+      0.048413724,
+      1e-09,
+      -0.998827398
+    ],
+    "local_rest_position_cm": [
+      8.833090782,
+      6.98781395,
+      -3.207805395
+    ],
+    "local_rest_rotation_xyzw": [
+      0.523620546,
+      0.523620546,
+      0.475206822,
+      -0.475206822
+    ]
+  },
+  {
+    "index": 123,
+    "name": "r_eye_null",
+    "parent": 122,
+    "parent_name": "r_eye",
+    "rest_position_cm": [
+      -3.371757507,
+      162.531997681,
+      12.221212387
+    ],
+    "rest_rotation_xyzw": [
+      -3e-08,
+      0.048413724,
+      1e-09,
+      -0.998827398
+    ],
+    "local_rest_position_cm": [
+      0.000123735,
+      0.0,
+      1.696502328
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 124,
+    "name": "l_eye",
+    "parent": 113,
+    "parent_name": "c_head",
+    "rest_position_cm": [
+      3.207999945,
+      162.531997681,
+      10.533003807
+    ],
+    "rest_rotation_xyzw": [
+      3e-08,
+      0.048413724,
+      1e-09,
+      0.998827398
+    ],
+    "local_rest_position_cm": [
+      8.833090782,
+      6.988166809,
+      3.207999945
+    ],
+    "local_rest_rotation_xyzw": [
+      -0.475206822,
+      -0.475206822,
+      -0.523620546,
+      0.523620546
+    ]
+  },
+  {
+    "index": 125,
+    "name": "l_eye_null",
+    "parent": 124,
+    "parent_name": "l_eye",
+    "rest_position_cm": [
+      3.372214317,
+      162.531997681,
+      12.221619606
+    ],
+    "rest_rotation_xyzw": [
+      3e-08,
+      0.048413724,
+      1e-09,
+      0.998827398
+    ],
+    "local_rest_position_cm": [
+      0.000131865,
+      0.0,
+      1.696581721
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "index": 126,
+    "name": "c_head_null",
+    "parent": 113,
+    "parent_name": "c_head",
+    "rest_position_cm": [
+      0.0,
+      172.77520752,
+      3.544837952
+    ],
+    "rest_rotation_xyzw": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "local_rest_position_cm": [
+      19.076295853,
+      -0.0,
+      -0.0
+    ],
+    "local_rest_rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  }
+]

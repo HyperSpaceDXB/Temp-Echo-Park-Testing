@@ -1,0 +1,31 @@
+[
+  {
+    "before": "2026-12-21T15:20:21+04:00",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "driver": "591.91",
+    "used_mib": 356,
+    "utilization": 3,
+    "compute": [
+      "Dollars_MONO.exe"
+    ],
+    "unreal": false,
+    "mono": true,
+    "mono_lock": false,
+    "command": [
+      "D:\\UE\\EchoParkv2\\bakeoff\\fab\\run.cmd",
+      "--clip",
+      "D:\\UE\\EchoParkv2\\bakeoff\\clips\\c2_duo.mp4",
+      "--out",
+      "D:\\UE\\EchoParkv2\\bakeoff\\results\\final\\fab\\fab-l-torch\\c2_duo",
+      "--variant",
+      "fab-l",
+      "--mode",
+      "graph",
+      "--video-contact"
+    ],
+    "RTMW_EP": null,
+    "seconds": 69.61,
+    "exit_code": 0,
+    "valid": true
+  }
+]

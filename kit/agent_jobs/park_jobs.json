@@ -1,0 +1,15 @@
+{
+  "note": "Jobs for the park runner on the night of 21 Dec 2026. Token-free. The lead sends them one by one with: python3 tools/park-link/lead_send.py <id>. A job id can be used once on the park PC, so a repeat needs --as-id with a new id, and a changed brief needs --brief-as with a new file name.",
+  "order": "p01 and p02 first. p03 to p07 only after p02 wrote CAPTURED (the runner takes three at a time). p08 alone when p03 to p07 are done. p09 last.",
+  "jobs": [
+    {"id": "p01-facts",            "brief": "p01-facts.md",            "model": "gpt-6.3-astra", "effort": "medium", "timeout_minutes": 40},
+    {"id": "p02-dollarsmono",      "brief": "p02-dollarsmono.md",      "model": "gpt-6.3-astra", "effort": "medium", "timeout_minutes": 90},
+    {"id": "p03-setup-instanthmr", "brief": "p03-setup-instanthmr.md", "model": "gpt-6.3-astra", "effort": "medium", "timeout_minutes": 75},
+    {"id": "p04-setup-fab",        "brief": "p04-setup-fab.md",        "model": "gpt-6.3-astra", "effort": "high",   "timeout_minutes": 75},
+    {"id": "p05-setup-rtmw3d",     "brief": "p05-setup-rtmw3d.md",     "model": "gpt-6.3-astra", "effort": "medium", "timeout_minutes": 75},
+    {"id": "p06-setup-maxine",     "brief": "p06-setup-maxine.md",     "model": "gpt-6.3-astra", "effort": "high",   "timeout_minutes": 75},
+    {"id": "p07-setup-gemx",       "brief": "p07-setup-gemx.md",       "model": "gpt-6.3-astra", "effort": "high",   "timeout_minutes": 75},
+    {"id": "p08-measure",          "brief": "p08-measure.md",          "model": "gpt-6.3-astra", "effort": "high",   "timeout_minutes": 200},
+    {"id": "p09-wrapup",           "brief": "p09-wrapup.md",           "model": "gpt-6.3-astra", "effort": "medium", "timeout_minutes": 30}
+  ]
+}

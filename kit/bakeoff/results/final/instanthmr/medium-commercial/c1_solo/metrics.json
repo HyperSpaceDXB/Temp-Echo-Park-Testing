@@ -1,0 +1,79 @@
+{
+  "candidate": "instanthmr",
+  "variant": "medium-commercial",
+  "runtime": "ONNX Runtime 1.26.0 TensorrtExecutionProvider, PyTorch 2.11.0+cu128 RF-DETR medium, TensorRT 10.15.1.29",
+  "ran_in": "windows-native",
+  "added_delay_frames": 0,
+  "other_gpu_jobs_running": true,
+  "output": {
+    "joint_count": 70,
+    "gives_rotations": true,
+    "rotation_format": "MHR model parameter vector with rig Euler and hinge channels",
+    "has_heel_toe": true,
+    "has_contact": false,
+    "per_joint_confidence": false,
+    "causal": true
+  },
+  "notes": "Other GPU workload may include Unreal or other candidates. Model bucket is the crop-to-fit graph with host transfers. Pose bucket includes the full mesh/body graph; total includes matching but excludes common-schema conversion and I/O. 3D points are centred at the midpoint between hips. A zero process VRAM value with a null source means unavailable.",
+  "fit": 2,
+  "detector": "rfdetr-medium",
+  "detector_stride": 1,
+  "max_persons": 6,
+  "overlay_source": "network 2D",
+  "network_providers": [
+    "TensorrtExecutionProvider",
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "body_providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "detected_people_counts": {
+    "0": 0,
+    "1": 288,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+  },
+  "total_ms_by_people": {
+    "1": {
+      "frames": 268,
+      "mean": 59.384346275882265,
+      "p95": 69.13108504377304
+    }
+  },
+  "vram_peak_mb_process": 559.54296875,
+  "vram_process_source": "Windows GPU Process Memory Dedicated Usage",
+  "clip": "c1_solo.mp4",
+  "frames": 288,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "clip_fps": 23.976023976023978,
+  "people_per_frame_mean": 1.0,
+  "timing_ms": {
+    "detect_per_frame": {
+      "mean": 44.54983878835563,
+      "p95": 52.6447199867107
+    },
+    "pose_per_person": {
+      "mean": 14.712583584669254,
+      "p95": 18.510635034181174
+    },
+    "total_per_frame": {
+      "mean": 59.384346275882265,
+      "p95": 69.13108504377304
+    },
+    "model_per_person": {
+      "mean": 4.914826861193487,
+      "p95": 6.32428486132994
+    }
+  },
+  "fps_end_to_end": 16.83945454841404,
+  "vram_peak_mb_gpu_total": 1166.72265625,
+  "vram_baseline_mb_gpu_total": 607.625
+}

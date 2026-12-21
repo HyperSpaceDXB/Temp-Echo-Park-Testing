@@ -1,0 +1,26 @@
+[
+  {
+    "before": "2026-12-21T15:40:14+04:00",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "driver": "591.91",
+    "used_mib": 356,
+    "utilization": 13,
+    "compute": [
+      "Dollars_MONO.exe"
+    ],
+    "unreal": false,
+    "mono": true,
+    "mono_lock": false,
+    "command": [
+      "D:\\UE\\EchoParkv2\\bakeoff\\gemx\\run.cmd",
+      "--clip",
+      "D:\\UE\\EchoParkv2\\bakeoff\\clips\\c3_group.mp4",
+      "--out",
+      "D:\\UE\\EchoParkv2\\bakeoff\\results\\final\\gemx\\gemx-body-single\\c3_group",
+      "--variant",
+      "gemx-body-single",
+      "--alone"
+    ],
+    "RTMW_EP": null
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "before": "2026-12-21T14:31:52+04:00",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "driver": "591.91",
+    "used_mib": 356,
+    "utilization": 3,
+    "compute": [
+      "Dollars_MONO.exe"
+    ],
+    "unreal": false,
+    "mono": true,
+    "mono_lock": false,
+    "command": [
+      "D:\\UE\\EchoParkv2\\bakeoff\\maxine\\run.cmd",
+      "--clip",
+      "D:\\UE\\EchoParkv2\\bakeoff\\clips\\c4_hard.mp4",
+      "--out",
+      "D:\\UE\\EchoParkv2\\bakeoff\\results\\final\\maxine\\legacy34\\c4_hard",
+      "--variant",
+      "legacy34"
+    ],
+    "RTMW_EP": null,
+    "seconds": 8.69,
+    "exit_code": 0,
+    "valid": true
+  }
+]

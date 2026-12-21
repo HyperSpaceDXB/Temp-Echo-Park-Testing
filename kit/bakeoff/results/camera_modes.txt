@@ -1,0 +1,19 @@
+[in#0 @ 000001f2f28611c0] "ASUS FHD webcam" (video)
+[in#0 @ 000001f2f28611c0]   Alternative name "@device_pnp_\\?\usb#vid_3277&pid_0096&mi_00#6&ead33bb&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\global"
+[in#0 @ 000001f2f28611c0] "OBS Virtual Camera" (none)
+[in#0 @ 000001f2f28611c0]   Alternative name "@device_sw_{860BB310-5D01-11D0-BD3B-00A0C911CE86}\{A3FCE0F5-3493-419F-958A-ABA1250EC20B}"
+[in#0 @ 000001f2f28611c0] "Microphone Array (Realtek(R) Audio)" (audio)
+[in#0 @ 000001f2f28611c0]   Alternative name "@device_cm_{33D9A762-90C8-11D0-BD43-00A0C911CE86}\wave_{EEB79FC2-9820-41D4-9552-E36C1BC5E905}"
+Error opening input file dummy.
+[in#0 @ 000001887022fb80] DirectShow video device options (from video devices)
+[in#0 @ 000001887022fb80]  Pin "Capture" (alternative pin name "Capture")
+[in#0 @ 000001887022fb80]   pixel_format=yuyv422  min s=1920x1080 fps=5 max s=1920x1080 fps=30
+[in#0 @ 000001887022fb80]   pixel_format=yuyv422  min s=1280x960 fps=15 max s=1280x960 fps=30
+[in#0 @ 000001887022fb80]   pixel_format=yuyv422  min s=1280x720 fps=10 max s=1280x720 fps=30
+[in#0 @ 000001887022fb80]   pixel_format=yuyv422  min s=640x480 fps=15 max s=640x480 fps=30
+[in#0 @ 000001887022fb80]   pixel_format=yuyv422  min s=640x360 fps=15 max s=640x360 fps=30
+[in#0 @ 000001887022fb80]   pixel_format=yuyv422  min s=352x288 fps=15 max s=352x288 fps=30
+[in#0 @ 000001887022fb80]   pixel_format=yuyv422  min s=320x240 fps=15 max s=320x240 fps=30
+[in#0 @ 000001887022fb80]   pixel_format=yuyv422  min s=176x144 fps=15 max s=176x144 fps=30
+[in#0 @ 000001887022fb80]   pixel_format=yuyv422  min s=160x120 fps=15 max s=160x120 fps=30
+Error opening input file video=ASUS FHD webcam.
