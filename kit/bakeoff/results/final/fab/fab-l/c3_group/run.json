@@ -23,6 +23,35 @@
     "RTMW_EP": null,
     "seconds": 98.02,
     "exit_code": 0,
+    "valid": true,
+    "excluded": "Possible outside GPU load. Superseded by isolated repeat."
+  },
+  {
+    "before": "2026-12-21T16:05:03+04:00",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "driver": "591.91",
+    "used_mib": 356,
+    "utilization": 3,
+    "compute": [
+      "Dollars_MONO.exe"
+    ],
+    "unreal": false,
+    "mono": true,
+    "mono_lock": false,
+    "command": [
+      "D:\\UE\\EchoParkv2\\bakeoff\\fab\\run.cmd",
+      "--clip",
+      "D:\\UE\\EchoParkv2\\bakeoff\\clips\\c3_group.mp4",
+      "--out",
+      "D:\\UE\\EchoParkv2\\bakeoff\\results\\final\\fab\\fab-l\\c3_group",
+      "--variant",
+      "fab-l"
+    ],
+    "RTMW_EP": null,
+    "RTMW_LIMIT_PEOPLE": null,
+    "outside_python_seen": false,
+    "seconds": 80.77,
+    "exit_code": 0,
     "valid": true
   }
 ]

@@ -81,6 +81,7 @@ def main():
     ap.add_argument('--variant',choices=['fab-s','fab-l','fab-h'],default='fab-l')
     ap.add_argument('--max-frames',type=int)
     ap.add_argument('--limit-people',type=int)
+    ap.add_argument('--tallest',action='store_true',help='Solo timing control only')
     ap.add_argument('--detect-every',type=int,default=1)
     ap.add_argument('--video-contact',action='store_true')
     ap.add_argument('--mode',choices=['graph','eager','compile','trt'],default=None)
@@ -102,7 +103,10 @@ def main():
                 with run.time('detect_per_frame'):
                     rgb = cv2.cvtColor(bgr,cv2.COLOR_BGR2RGB)
                     boxes = (model.detect(rgb) if i % args.detect_every == 0 else
-                             h.next_boxes(people,rgb))[:args.limit_people]
+                             h.next_boxes(people,rgb))
+                    if args.tallest:
+                        boxes = sorted(boxes,key=lambda b:b[3]-b[1],reverse=True)[:1]
+                    boxes = boxes[:args.limit_people]
                 with run.time('pose_per_person',len(boxes)):
                     results = model.predict(rgb,boxes=boxes)
                     if video:
@@ -133,7 +137,8 @@ def main():
                   runtime=runtime,
                   ran_in='windows-native',added_delay_frames=0,other_gpu_jobs_running=monitor.other,output=output,
                   vram_peak_mb_process=dedicated or torch_peak,
-                  detector_stride=args.detect_every, rotation_sets_copied=video.copied if video else 0,
+                  detector_stride=args.detect_every, tallest_only=args.tallest,
+                  rotation_sets_copied=video.copied if video else 0,
                   total_ms_by_count=times,
                   notes=f'Local decoder config. SMPL off. Detector stride {args.detect_every}. '
                         f'{"CPU ContactGRU + 127 rotations copied" if video else "Static contacts" if output["has_contact"] else "No contact head"}. '

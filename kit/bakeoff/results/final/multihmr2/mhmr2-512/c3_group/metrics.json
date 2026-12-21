@@ -21,23 +21,23 @@
   "total_ms_by_detection_count": {
     "4": {
       "frames": 1,
-      "mean": 154.63180001825094,
-      "p95": 154.63180001825094
+      "mean": 139.06499999575317,
+      "p95": 139.06499999575317
     },
     "5": {
       "frames": 233,
-      "mean": 154.58740729462883,
-      "p95": 210.92440001666546
+      "mean": 142.83811716590668,
+      "p95": 173.0687999166548
     },
     "6": {
       "frames": 23,
-      "mean": 152.37471737655932,
-      "p95": 176.8981599016115
+      "mean": 138.646721728551,
+      "p95": 152.01579993590713
     },
     "7": {
       "frames": 11,
-      "mean": 148.16856367344207,
-      "p95": 171.4262500172481
+      "mean": 146.04618180204523,
+      "p95": 164.72514998167753
     }
   },
   "notes": "Long edge 512. One pass including CPU copy and FeatPelvisTracker. No separate detector. Pose/person amortizes frame time over detections. 15 pivots plus Anny mesh heels and big toes. VRAM process source in process_source. Sharing flag samples other NVML compute PIDs every 60 frames.",
@@ -55,15 +55,15 @@
       "p95": 0
     },
     "pose_per_person": {
-      "mean": 29.8467994217742,
-      "p95": 42.093432019464665
+      "mean": 27.612520880947386,
+      "p95": 34.50435996055603
     },
     "total_per_frame": {
-      "mean": 154.1342179094608,
-      "p95": 210.38884005974978
+      "mean": 142.59600335534023,
+      "p95": 172.3994748084806
     }
   },
-  "fps_end_to_end": 6.487852039366138,
-  "vram_peak_mb_gpu_total": 2821.8203125,
+  "fps_end_to_end": 7.012819268910807,
+  "vram_peak_mb_gpu_total": 2796.72265625,
   "vram_baseline_mb_gpu_total": 607.625
 }

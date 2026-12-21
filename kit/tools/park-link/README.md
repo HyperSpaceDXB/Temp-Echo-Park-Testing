@@ -24,7 +24,7 @@ git -c credential.helper= ls-remote https://github.com/HyperSpaceDXB/Temp-Echo-P
 
 ## Park PC at 22:00
 
-**Hammad** - Close Echo Park and OBS. Back up `%APPDATA%\obs-studio` outside the test folders. Check for 100 GB free, no sleep and no update restart overnight. Stay in the Windows user that is already signed in. Run `Test-Path $HOME\.codex` first. If it says True, someone already uses Codex on this PC: stop and tell the lead before `codex login`. If C: has less than 100 GB free, make a folder on a drive that has, and use it in place of `$HOME` below. Install [Git for Windows](https://git-scm.com/install/windows) and the laptop's [standalone Codex CLI](https://github.com/openai/codex#installing-and-running-codex-cli) in Windows PowerShell.
+**Hammad** - Close Echo Park and OBS. Back up `%APPDATA%\obs-studio` outside the test folders. Check free space on the drive you will use and tell the lead the number: the full set of tests needs about 110 GB, and the start line refuses under 100 GB. Check for no sleep and no update restart overnight. Stay in the Windows user that is already signed in. Run `Test-Path $HOME\.codex` first. If it says True, someone already uses Codex on this PC: stop and tell the lead before `codex login`. If C: has less than 100 GB free, make a folder on a drive that has, and use it in place of `$HOME` below. Install [Git for Windows](https://git-scm.com/install/windows) and the laptop's [standalone Codex CLI](https://github.com/openai/codex#installing-and-running-codex-cli) in Windows PowerShell.
 
 ```powershell
 winget install --id Git.Git -e --source winget

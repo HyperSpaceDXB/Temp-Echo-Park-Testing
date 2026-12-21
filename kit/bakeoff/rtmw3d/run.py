@@ -169,6 +169,7 @@ def main():
     parser.add_argument("--variant", choices=VARIANTS, default=VARIANTS[0])
     parser.add_argument("--max-frames", type=int)
     parser.add_argument("--detect-every", type=int, default=1)
+    parser.add_argument("--tallest", action="store_true", help="Solo timing control only")
     args = parser.parse_args()
     if args.detect_every < 1:
         parser.error("--detect-every must be positive")
@@ -212,6 +213,8 @@ def main():
                                  if box[2] > box[0] and box[3] > box[1]]
                     else:
                         boxes = h.next_boxes(people, image).tolist()
+                    if args.tallest:
+                        boxes = sorted(boxes,key=lambda b:b[3]-b[1],reverse=True)[:1]
                     if crop_limit:
                         boxes = boxes[:crop_limit]
                 with run.time("pose_per_person", len(boxes)):
@@ -248,13 +251,13 @@ def main():
             runtime=f"rtmlib {version('rtmlib')} + ORT {ort.__version__} {first}",
             ran_in="windows-native", added_delay_frames=0, other_gpu_jobs_running=True,
             vram_peak_mb_process=peak or 0,
-            timing_by_detected_count=grouped_timing, detector_stride=args.detect_every,
+            timing_by_detected_count=grouped_timing, detector_stride=args.detect_every, tallest_only=args.tallest,
             output=dict(joint_count=133, gives_rotations=False, rotation_format="",
                         has_heel_toe=True, has_contact=False, per_joint_confidence=True, causal=True),
             notes=(f"19 common joints exported. Pose model {pose.model}. Detector {det_ep}. "
                    f"People-count histogram: {dict(sorted(counts.items()))}. "
                    f"Pose input batch: {pose.batch_size}. "
-                   f"Highest-scoring boxes limited to {crop_limit or 'all'}. {memory_note}"),
+                   f"Selection: {'tallest only' if args.tallest else crop_limit or 'all'}. {memory_note}"),
         )
         print(f"{metrics['frames']} frames; counts {dict(sorted(counts.items()))}; "
               f"timings {metrics['timing_ms']}; "

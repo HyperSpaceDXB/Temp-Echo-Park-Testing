@@ -15,6 +15,7 @@ The project folder is the folder that holds this `AGENTS.md`. On Hammad's laptop
 - Never update or change the NVIDIA driver, Blackmagic Desktop Video, or any other driver or installed program. If a package needs a newer driver than this PC has, use an older package that fits, or stop and report. Do not "fix" the PC.
 - No system-wide installs and no changes to PATH. Everything goes inside the project folder, as in `bakeoff\README.md`. `uv.exe` is in `tools\bin\`.
 - Write only inside the project folder. You may read elsewhere when your brief asks for facts.
+- Never let the free space on the project's drive fall under 20 GB. Check it before every download of more than 2 GB. If a download would take it under 20 GB, do not start it: stop and report.
 - This copy of the project is **not a git repository**. Never run `git init`, never commit, never stage, whatever `AGENTS.md` or a laptop brief says about commits. Your files on disk are the record.
 - No sign-ins, no accounts, no licence click-throughs. Keys come only from the environment and are never printed or written to disk.
 - Do not use the DeckLink input or the camera unless your brief says so.

@@ -183,3 +183,41 @@ Used local test repositories and the runner's stub. Simulated the uv outage and 
 - `tools/park-link/README.md`: who can push, make and test the park PC's token today, `.codex` check, another drive if C: is short, stay connected until the MONO capture is done, restart with `-MinFreeGB 10`, fallback line for the Codex install.
 - Park briefs `park-common.md`, `p01-facts.md`, `p02-dollarsmono.md` changed before the first kit build (not a git repository there, facts the lead needs early, a status file the lead can see).
 - New: `tools/park-link/lead_send.py` and `agent_jobs/park_jobs.json` (the lead sends park jobs with them), tested against a fake link folder. New brief `agent_jobs/briefs/0016-park-link-rehearsal.md`, to be dispatched after the first push.
+
+## 21 Dec 2026, 16:03 check-in (Claude, Echo Park chat)
+
+- 15:43. First push of the kit to the link repo from Hammad's sync loop (344 files). No sync errors since.
+- 16:02. Job 0016 dispatched: rehearsal of the park side on the laptop against the real repo.
+
+## 21 Dec 2026, 16:10. Job 0016 (Codex)
+
+- Rehearsed the README on a fresh GitHub clone. Both dry starts passed. One job arrived, the changed brief was refused, and three heartbeats had no errors. No runner started.
+- Verified an empty remote to_park tree and removed the temp folder. Rehearsal from_park files remain. Laptop bakeoff measured 122.45 GiB. See tools/park-link/REHEARSAL_2026-12-21.md.
+
+## 21 Dec 2026, 16:34 check-in (Claude, Echo Park chat)
+
+- Job 0016 (rehearsal) read: all steps passed. Clean-up checked by me: nothing left under `to_park`. Facts recorded in `docs/STATE.md` section 6b (line endings, disk sizes, the laptop's machine name).
+- README: the park PC needs about 110 GB free for the full set of tests.
+- 16:33. Job 0017 dispatched: park-ready measuring tools (anchors, measuring into `results/final_park`, park comparison, notes), because job 0009's tools read files that the kit does not carry.
+
+## 2026-12-21 | Job 0009 | Laptop bake-off
+
+- Waited for the Dollars MONO lock from 14:25 to 14:31 Dubai. Ran the six harness trackers serially on the RTX 5060 Laptop with 8 GB. Unreal was closed and MONO stayed open after capture. All 63 retained starts showed 356 MiB in nvidia-smi. Repeated 15 measurements for possible outside GPU activity and four solo controls to select the tallest box.
+- Added the every-tenth-frame detector test, FAB rotation copy and causal video contact path, run checks, comparison and grid tools. Included Multi-HMR 2 at 512 on all clips after it beat compiled 768 on the group. Used existing SAM poses and the quiet MONO measurements. No installs or editor changes.
+- Validated 67 runs and 21,168 frames including saved SAM. Checked four labelled 2560x1200 videos, frame counts 288, 360, 288 and 360, and all 44 still tiles. Verified the 25 harness rows and 18 links in bakeoff/results/RESULTS.md. Whole group measured 111.29 fps for legacy34, 27.20 fps for InstantHMR medium with detection every tenth frame, and 18.57 fps for FAB-S TensorRT. MONO measured 20.82 Hz per subject and about 450 ms of group delay.
+- Report and data are in bakeoff/results/RESULTS.md and bakeoff/results/final/comparison.json. MP4s and poses.jsonl stay local under the project ignore rules. No park measurements.
+
+## 2026-12-21 | Job 0017 | Park measuring tools
+
+- Waited for job 0009 to finish. Added park measurement, comparison, grid stills and the p08 commands in bakeoff/common/PARK_MEASURE.md. Copied 12 pairs of pose and metrics files from jobs 0009 and 0012 into results/anchors. All matched the sources and passed git check-ignore. Largest file 4,043,813 bytes.
+- Ran park_measure.py A --test on the RTX 5060 Laptop. InstantHMR medium on c2_duo and Maxine legacy34 on c3_group produced byte-identical poses to job 0009. Presence, both alignments and jitter matched exactly. They took 49.98 and 9.09 ms/frame. Every test started with Dollars MONO open, Unreal closed, 356 MiB used and no other Python GPU user.
+- Tested A --single on the group. Mean ms/frame at exactly five detections for batch (job 0009) and single (0017) were FAB-S 50.085 and 60.724, FAB-L 175.266 and 187.887 (211 frames each), GEM-X 189.252 and 415.130 (252 frames). Both FAB controls kept the FP16 detector and used only batch 1. These are separate laptop runs.
+- Rehearsed outside the project on a copy of the 344-file kit plus the finished comparison baseline, new files and two test runs. Rebuilt the common environment locally with uv. Verified readiness, zero forbidden file accesses and identical comparisons without laptop poses or SAM output. Tested waits, retries and pose flags with simulated failures and score changes. All four grid stills built from the full laptop overlay set were below 2 MB.
+- Checked 44 cached phase A runs and reproduced all 67 laptop comparison entries in memory without writing laptop results. Removed test outputs, temporary kit, rebuilt test environment and markers. Found zero PARK_READY.txt files under bakeoff. The live kit was left alone and needs a refresh before p08.
+
+## 21 Dec 2026, 17:09 check-in (Claude, Echo Park chat)
+
+- Job 0009 (final laptop measurement, 14:25 to 16:38) reviewed: six group rows of `RESULTS.md` checked against `metrics.json`, grid stills viewed. Summary and caveats in `docs/STATE.md` section 6.
+- Job 0017 (16:33 to 16:51) reviewed: park-ready measuring tools and anchors. No `PARK_READY.txt` or test marker left on the laptop.
+- `agent_jobs/briefs/p08-measure.md` rewritten around `park_measure.py`, `park_compare.py`, `park_grids.py`. `p04-setup-fab.md` leaves FAB-H out. `park-common.md` adds a 20 GB floor for free disk space.
+- Kit prediction: 397 files, 79 MiB. Hammad asked to rebuild the kit.

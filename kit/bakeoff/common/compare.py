@@ -174,41 +174,36 @@ def exact(folder,m,count):
     raise ValueError(folder)
 
 
-def compare():
-    results = {}
-    for clip in CLIPS:
-        anchors = roster(clip,validate(FINAL/'maxine/bpe-contact'/clip)[1])
-        refs = {'rtmw':FINAL/'rtmw3d/rtmw-x-2d'/clip,'sam':REF/clip}
-        targets = {k:dancers(validate(f)[1],anchors)[0] for k,f in refs.items() if f.exists()}
-        folders = sorted(f.parent for f in FINAL.glob('*/*/'+clip+'/metrics.json'))
-        if (REF/clip).exists():
-            folders.append(REF/clip)
-        for folder in folders:
-            label = folder.parent.name
-            m,frames = validate(folder)
-            real,presence = dancers(frames,anchors)
-            flat = m['variant']=='rtmw-x-2d'
-            motion_data = motion(real,m['clip_fps'],flat)
-            if presence['false_person_frames']:
-                raw = motion(frames,m['clip_fps'],flat)
-                motion_data['including_extras'] = raw
-            if label.endswith('-torch'):
-                assert m['rotation_sets_copied']==sum(map(len,frames))
-            timing = m['timing_ms']
-            out = dict(candidate=m['candidate'],variant=m['variant'],runtime=m['runtime'],
-                       frames=len(frames),output=m['output'],delay_frames=m['added_delay_frames'],
-                       mean_people=m['people_per_frame_mean'],pose_ms=timing['pose_per_person']['mean'],
-                       detector_ms=timing['detect_per_frame']['mean'],frame_ms=timing['total_per_frame']['mean'],
-                       p95_ms=timing['total_per_frame']['p95'],fps=m['fps_end_to_end'],
-                       exact_count_frame_ms=exact(folder,m,DANCERS[clip]),
-                       gpu_peak_mib=m['vram_peak_mb_gpu_total'],baseline_mib=m['vram_baseline_mb_gpu_total'],
-                       process_mib=m['vram_peak_mb_process'] or None,presence=presence,
-                       alignment={k:alignment(real,r) for k,r in targets.items()},**motion_data)
-            results.setdefault(label,{})[clip]=out
-            print(clip,label,len(frames),'miss',presence['missing'],'extra',presence['false_person_frames'],
-                  'jitter',round(out['jitter']['mean'],5),'ms',round(out['frame_ms'],2),flush=True)
+def score(folder, anchors, targets, *, overlay=True):
+    clip = folder.name
+    label = folder.parent.name
+    m,frames = validate(folder, overlay=overlay)
+    real,presence = dancers(frames,anchors)
+    flat = m['variant']=='rtmw-x-2d'
+    motion_data = motion(real,m['clip_fps'],flat)
+    if presence['false_person_frames']:
+        raw = motion(frames,m['clip_fps'],flat)
+        motion_data['including_extras'] = raw
+    if label.endswith('-torch'):
+        assert m['rotation_sets_copied']==sum(map(len,frames))
+    timing = m['timing_ms']
+    out = dict(candidate=m['candidate'],variant=m['variant'],runtime=m['runtime'],
+               frames=len(frames),output=m['output'],delay_frames=m['added_delay_frames'],
+               mean_people=m['people_per_frame_mean'],pose_ms=timing['pose_per_person']['mean'],
+               detector_ms=timing['detect_per_frame']['mean'],frame_ms=timing['total_per_frame']['mean'],
+               p95_ms=timing['total_per_frame']['p95'],fps=m['fps_end_to_end'],
+               exact_count_frame_ms=exact(folder,m,DANCERS[clip]),
+               gpu_peak_mib=m['vram_peak_mb_gpu_total'],baseline_mib=m['vram_baseline_mb_gpu_total'],
+               process_mib=m['vram_peak_mb_process'] or None,presence=presence,
+               alignment={k:alignment(real,r) for k,r in targets.items()},**motion_data)
+    print(clip,label,len(frames),'miss',presence['missing'],'extra',presence['false_person_frames'],
+          'jitter',out['jitter']['mean'],'ms',round(out['frame_ms'],2),flush=True)
+    return out
+
+
+def report(results):
     for v in STRIDE.values():
-        if v+'-d10' not in results:
+        if GROUP not in results.get(v+'-d10', {}) or GROUP not in results.get(v, {}):
             continue
         test = results[v+'-d10'][GROUP]
         base = results[v][GROUP]
@@ -226,6 +221,21 @@ def compare():
         timing='Whole warmed clips. exact_count_frame_ms additionally restricts to detector counts equal to known cast size.',
         extras='Unmatched detections are excluded from primary motion and alignment. including_extras contains motion on all tracks where different.'),
         variants=results)
+    return data
+
+
+def compare():
+    results = {}
+    for clip in CLIPS:
+        anchors = roster(clip,validate(FINAL/'maxine/bpe-contact'/clip)[1])
+        refs = {'rtmw':FINAL/'rtmw3d/rtmw-x-2d'/clip,'sam':REF/clip}
+        targets = {k:dancers(validate(f)[1],anchors)[0] for k,f in refs.items() if f.exists()}
+        folders = sorted(f.parent for f in FINAL.glob('*/*/'+clip+'/metrics.json'))
+        if (REF/clip).exists():
+            folders.append(REF/clip)
+        for folder in folders:
+            results.setdefault(folder.parent.name,{})[clip] = score(folder, anchors, targets)
+    data = report(results)
     (FINAL/'comparison.json').write_text(json.dumps(data,indent=2,allow_nan=False)+'\n')
     print('Validated',sum(map(len,results.values())),'runs',
           sum(m['frames'] for v in results.values() for m in v.values()),'frames')

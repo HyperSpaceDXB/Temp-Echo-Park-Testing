@@ -20,14 +20,14 @@
   "total_ms_by_count": {
     "2": [
       260,
-      74.11
+      72.846
     ],
     "3": [
       8,
-      140.246
+      139.044
     ]
   },
-  "notes": "Local decoder config. SMPL off. Detector stride 1. Static contacts. Process = Windows dedicated GPU memory, sampled 150 ms including load. Torch peak 174.91 MiB. Other GPU processes via NVML. Box cap None. Timed count -> [frames, mean ms/frame] {2: [260, 74.11], 3: [8, 140.246]}",
+  "notes": "Local decoder config. SMPL off. Detector stride 1. Static contacts. Process = Windows dedicated GPU memory, sampled 150 ms including load. Torch peak 174.91 MiB. Other GPU processes via NVML. Box cap None. Timed count -> [frames, mean ms/frame] {2: [260, 72.846], 3: [8, 139.044]}",
   "clip": "c1_solo.mp4",
   "frames": 288,
   "resolution": [
@@ -38,19 +38,19 @@
   "people_per_frame_mean": 2.0277777777777777,
   "timing_ms": {
     "detect_per_frame": {
-      "mean": 7.35779587742386,
-      "p95": 10.756349936127659
+      "mean": 6.79898058644621,
+      "p95": 9.346124972216783
     },
     "pose_per_person": {
-      "mean": 33.81609705684241,
-      "p95": 35.99290002603084
+      "mean": 33.47480882332414,
+      "p95": 34.515550010837615
     },
     "total_per_frame": {
-      "mean": 76.08372350866253,
-      "p95": 81.0694499174133
+      "mean": 74.82250747027626,
+      "p95": 77.21533002331853
     }
   },
-  "fps_end_to_end": 13.143415620111504,
-  "vram_peak_mb_gpu_total": 3823.8203125,
+  "fps_end_to_end": 13.364962413178368,
+  "vram_peak_mb_gpu_total": 3504.72265625,
   "vram_baseline_mb_gpu_total": 607.625
 }

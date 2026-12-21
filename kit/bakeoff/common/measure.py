@@ -20,19 +20,19 @@ MAIN = {
     'rtmw3d': ['rtmw-x-2d', 'rtmw3d-x'],
     'instanthmr': ['medium', 'medium-commercial'],
     'fab': ['fab-s', 'fab-l'],
-    'multihmr2': ['mhmr2-compiled'],
+    'multihmr2': ['mhmr2-compiled','mhmr2-512'],
     'gemx': ['gemx-body'],
 }
 EXTRA = {
     'instanthmr': ['nano', 'medium-filtered'], 'rtmw3d': ['rtmw3d-l'],
-    'multihmr2': ['mhmr2', 'mhmr2-512'], 'maxine': ['bpe-nocontact'],
+    'multihmr2': ['mhmr2'], 'maxine': ['bpe-nocontact'],
     'gemx': ['gemx-body-single'], 'fab': ['fab-h'],
 }
 STRIDE = {'fab': 'fab-s', 'instanthmr': 'medium', 'rtmw3d': 'rtmw3d-x', 'gemx': 'gemx-body'}
 JOINTS = [s+j for s in ('l_', 'r_') for j in ('shoulder','elbow','wrist','hip','knee','ankle')]
 
 
-def validate(folder):
+def validate(folder, *, overlay=True):
     m = json.loads((folder/'metrics.json').read_text())
     h.validate_metrics(m)
     clip = folder.name
@@ -53,9 +53,12 @@ def validate(folder):
             frames.append(row['people'])
     h.check(len(frames) == m['frames'], 'pose length')
     h.check(math.isclose(sum(map(len,frames))/len(frames),m['people_per_frame_mean']), 'people')
-    cap = h.cv2.VideoCapture(str(folder/'overlay.mp4'))
-    h.check(cap.isOpened() and int(cap.get(h.cv2.CAP_PROP_FRAME_COUNT)) == len(frames), 'overlay')
-    cap.release()
+    if overlay:
+        cap = h.cv2.VideoCapture(str(folder/'overlay.mp4'))
+        try:
+            h.check(cap.isOpened() and int(cap.get(h.cv2.CAP_PROP_FRAME_COUNT)) == len(frames), 'overlay')
+        finally:
+            cap.release()
     return m, frames
 
 
@@ -87,19 +90,33 @@ def jobs(phase):
     if phase=='S':
         for c in ('fab','rtmw3d'):
             for v in MAIN[c]:
-                yield c,v,v+'-one',['c1_solo'],['--limit-people','1'] if c=='fab' else []
+                yield c,v,v+'-one',['c1_solo'],['--tallest']
 
 
-def measure(c,v,label,clip,extra,allow_lock,repeat=False):
-    folder = FINAL/c/label/clip
+def measure(c,v,label,clip,extra,allow_lock,repeat=False,*,root=FINAL,fab_engines=None):
+    folder = root/c/label/clip
     path = folder/'run.json'
     if path.exists():
-        history = json.loads(path.read_text())
+        try:
+            history = json.loads(path.read_text())
+        except json.JSONDecodeError:
+            if root == FINAL:
+                raise
+            print('Incomplete run history, starting again', path)
+            history = []
         if repeat:
-            history[-1]['excluded'] = 'Possible outside GPU load. Superseded by isolated repeat.'
-        elif history[-1].get('valid'):
-            validate(folder)
-            return
+            history[-1]['excluded'] = ('First box sometimes selected mural. Repeated with tallest box.'
+                                       if label.endswith('-one') and '--tallest' not in history[-1]['command']
+                                       else 'Possible outside GPU load. Superseded by isolated repeat.')
+        elif history and history[-1].get('valid'):
+            try:
+                validate(folder)
+                return
+            except Exception as exc:
+                if root == FINAL:
+                    raise
+                print('Repeating incomplete park run', folder, exc)
+                history[-1].update(valid=False, error=str(exc))
     else:
         history = []
     folder.mkdir(parents=True,exist_ok=True)
@@ -107,17 +124,20 @@ def measure(c,v,label,clip,extra,allow_lock,repeat=False):
                RTMW_LIMIT_PEOPLE='0', RTMW_PROFILE='0', PYTHONUTF8='1')
     for key in ['HF_TOKEN','NGC_CLI_API_KEY']:
         env.pop(key,None)
+    if fab_engines is not None:
+        env['FAB_ENGINES'] = str(fab_engines)
     if c=='instanthmr':
         extra = ['--device','tensorrt','--fit','2',*extra]
-    if c=='rtmw3d' and label.endswith('-one'):
-        env['RTMW_LIMIT_PEOPLE']='1'
     if c=='gemx':
         extra = ['--alone',*extra]
     cmd = [str(BASE/c/'run.cmd'),'--clip',str(BASE/'clips'/f'{clip}.mp4'),'--out',str(folder),
            '--variant',v,*extra]
     for attempt in range(2):
         info = snapshot()
+        waiting = time.monotonic()
         while any('python' in name.lower() for name in info['compute']) or (info['mono_lock'] and not allow_lock):
+            if root != FINAL and info['mono_lock'] and time.monotonic()-waiting >= 45*60:
+                raise TimeoutError('MONO lock still present after 45 minutes. Resume once it clears.')
             print('Waiting for GPU',info,flush=True)
             time.sleep(30)
             info = snapshot()
@@ -127,26 +147,31 @@ def measure(c,v,label,clip,extra,allow_lock,repeat=False):
         history.append(info)
         path.write_text(json.dumps(history,indent=2))
         start = time.monotonic()
-        with subprocess.Popen(cmd,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT) as proc:
-            info['outside_python_seen'] = False
-            while True:
-                try:
-                    stdout,_ = proc.communicate(timeout=3)
-                    break
-                except subprocess.TimeoutExpired:
-                    names = subprocess.check_output(['nvidia-smi','--query-compute-apps=process_name',
-                                                     '--format=csv,noheader'],text=True).splitlines()
-                    if any('python' in n.lower() and not Path(n).is_relative_to(BASE) for n in names):
-                        info['outside_python_seen'] = True
-        info.update(seconds=round(time.monotonic()-start,2), exit_code=proc.returncode)
+        stdout = b''
         try:
+            with subprocess.Popen(cmd,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT) as proc:
+                info['outside_python_seen'] = False
+                while True:
+                    try:
+                        stdout,_ = proc.communicate(timeout=3)
+                        break
+                    except subprocess.TimeoutExpired:
+                        names = subprocess.check_output(['nvidia-smi','--query-compute-apps=process_name',
+                                                         '--format=csv,noheader'],text=True).splitlines()
+                        if any('python' in n.lower() and not Path(n).is_relative_to(BASE) for n in names):
+                            info['outside_python_seen'] = True
+            info.update(seconds=round(time.monotonic()-start,2), exit_code=proc.returncode)
             h.check(proc.returncode==0, 'runner exit '+str(proc.returncode))
             m,_ = validate(folder)
             h.check((m['candidate'],m['variant'])==(c,v),'identity')
+            if fab_engines is not None:
+                h.check('batches [1]' in m['runtime'], 'single-person FAB engine')
             info['valid'] = True
             print('PASS',label,clip,m['frames'],round(m['timing_ms']['total_per_frame']['mean'],2),
                   'ms/frame',round(m['fps_end_to_end'],2),'fps',flush=True)
         except Exception as exc:
+            if root == FINAL and 'exit_code' not in info:
+                raise
             info.update(valid=False,error=str(exc))
             print('FAIL',label,clip,exc,stdout.decode('utf8','replace')[-1700:],flush=True)
         path.write_text(json.dumps(history,indent=2))
