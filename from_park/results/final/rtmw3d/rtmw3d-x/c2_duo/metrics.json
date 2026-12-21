@@ -1,0 +1,62 @@
+{
+  "candidate": "rtmw3d",
+  "variant": "rtmw3d-x",
+  "runtime": "rtmlib 0.0.16 + ORT 1.22.0 TensorrtExecutionProvider",
+  "ran_in": "windows-native",
+  "added_delay_frames": 0,
+  "other_gpu_jobs_running": true,
+  "vram_peak_mb_process": 0,
+  "timing_by_detected_count": {
+    "2": {
+      "frames": 340,
+      "detect_per_frame": {
+        "mean": 30.447376759805003,
+        "p95": 36.97951484937221
+      },
+      "pose_per_person": {
+        "mean": 8.200466616407914,
+        "p95": 10.265035042539239
+      },
+      "total_per_frame": {
+        "mean": 46.87480412026429,
+        "p95": 55.0200201687403
+      }
+    }
+  },
+  "detector_stride": 1,
+  "output": {
+    "joint_count": 133,
+    "gives_rotations": false,
+    "rotation_format": "",
+    "has_heel_toe": true,
+    "has_contact": false,
+    "per_joint_confidence": true,
+    "causal": true
+  },
+  "notes": "19 common joints exported. Pose model rtmw3d-x. Detector CUDAExecutionProvider. People-count histogram: {2: 360}. Pose input batch: 1. Highest-scoring boxes limited to all. Per-process VRAM unavailable via NVML/WDDM (0 is missing).",
+  "clip": "c2_duo.mp4",
+  "frames": 360,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "clip_fps": 30.0,
+  "people_per_frame_mean": 2.0,
+  "timing_ms": {
+    "detect_per_frame": {
+      "mean": 30.447376759805003,
+      "p95": 36.97951484937221
+    },
+    "pose_per_person": {
+      "mean": 8.200466616407914,
+      "p95": 10.265035042539239
+    },
+    "total_per_frame": {
+      "mean": 46.87480412026429,
+      "p95": 55.0200201687403
+    }
+  },
+  "fps_end_to_end": 21.333422480750023,
+  "vram_peak_mb_gpu_total": 1724.72265625,
+  "vram_baseline_mb_gpu_total": 607.625
+}

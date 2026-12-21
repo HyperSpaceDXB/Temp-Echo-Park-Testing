@@ -1,0 +1,83 @@
+{
+  "candidate": "gemx",
+  "variant": "gemx-body",
+  "runtime": "torch 2.11.0+cu128 fp16 + SOMA 0.3.3 fp32, ORT 1.22.0 CUDA YOLOX-m",
+  "ran_in": "windows-native",
+  "other_gpu_jobs_running": false,
+  "added_delay_frames": 0,
+  "vram_peak_mb_process": 3447.29443359375,
+  "output": {
+    "joint_count": 77,
+    "gives_rotations": true,
+    "rotation_format": "3x3 global Hips + 76 local matrices",
+    "has_heel_toe": false,
+    "has_contact": false,
+    "per_joint_confidence": false,
+    "causal": true
+  },
+  "notes": "17 common joints. ToeEnd proxy, no heel. YOLOX-m score >0.70, box bottom >60% height. Process peak is PyTorch allocated only. by_count_ms arrays are detection, pose batch, total.",
+  "by_count_ms": {
+    "5": {
+      "frames": 252,
+      "mean": [
+        30.508146819932062,
+        158.66586586390252,
+        189.251618657542
+      ],
+      "median": [
+        29.610849916934967,
+        156.98760002851486,
+        187.99490004312247
+      ],
+      "p95": [
+        36.12384999869391,
+        173.04058496374637,
+        206.40282492386177
+      ]
+    },
+    "4": {
+      "frames": 16,
+      "mean": [
+        29.037393716862425,
+        135.9319812472677,
+        165.04072499810718
+      ],
+      "median": [
+        27.788199950009584,
+        134.55689989496022,
+        164.89065007772297
+      ],
+      "p95": [
+        33.59895007451996,
+        149.01817491045222,
+        175.93834991566837
+      ]
+    }
+  },
+  "detector_stride": 1,
+  "clip": "c3_group.mp4",
+  "frames": 288,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "clip_fps": 23.976023976023978,
+  "people_per_frame_mean": 4.944444444444445,
+  "timing_ms": {
+    "detect_per_frame": {
+      "mean": 30.420340664524918,
+      "p95": 36.083520064130425
+    },
+    "pose_per_person": {
+      "mean": 31.841925904576826,
+      "p95": 34.89504999946803
+    },
+    "total_per_frame": {
+      "mean": 187.80619217041158,
+      "p95": 206.0847448767163
+    }
+  },
+  "fps_end_to_end": 5.3246380667396735,
+  "vram_peak_mb_gpu_total": 5330.72265625,
+  "vram_baseline_mb_gpu_total": 607.625
+}

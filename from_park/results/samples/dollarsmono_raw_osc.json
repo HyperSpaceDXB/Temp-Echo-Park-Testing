@@ -1,0 +1,693 @@
+{
+  "perf_counter": 1922094.7015326,
+  "utc": "2026-12-21T08:18:14.691849+00:00",
+  "port": 39639,
+  "length": 3952,
+  "base64": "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",
+  "osc": [
+    {
+      "address": "/Dollars/Skeleton/pelvis",
+      "tags": ",fff",
+      "args": [
+        3.8919384479522705,
+        -55.524452209472656,
+        86.70671081542969
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/pelvis",
+      "tags": ",fffffff",
+      "args": [
+        -187.63006591796875,
+        -271.7410888671875,
+        89.50150299072266,
+        0.03268527612090111,
+        0.0386539101600647,
+        0.14473956823349,
+        -0.9881740808486938
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/spine",
+      "tags": ",fffffff",
+      "args": [
+        -188.86892700195312,
+        -270.33831787109375,
+        107.91592407226562,
+        0.010861486196517944,
+        0.04063865914940834,
+        0.14562155306339264,
+        -0.9884457588195801
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/chest",
+      "tags": ",fffffff",
+      "args": [
+        -190.23953247070312,
+        -269.7467956542969,
+        125.61266326904297,
+        0.049603141844272614,
+        0.014820830896496773,
+        0.0846872478723526,
+        -0.9950618743896484
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/shoulder_l",
+      "tags": ",fffffff",
+      "args": [
+        -184.7965545654297,
+        -268.961669921875,
+        148.80072021484375,
+        0.06470426917076111,
+        0.14672914147377014,
+        0.0042447298765182495,
+        -0.9870491623878479
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/shoulder_r",
+      "tags": ",fffffff",
+      "args": [
+        -196.81906127929688,
+        -266.86944580078125,
+        148.345947265625,
+        0.0316157341003418,
+        -0.15078233182430267,
+        0.15851791203022003,
+        -0.9752627611160278
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/upperarm_l",
+      "tags": ",fffffff",
+      "args": [
+        -171.6086883544922,
+        -271.0483703613281,
+        149.08616638183594,
+        0.01796472817659378,
+        -0.16037970781326294,
+        -0.054297223687171936,
+        -0.985397219657898
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/upperarm_r",
+      "tags": ",fffffff",
+      "args": [
+        -209.96722412109375,
+        -264.533935546875,
+        148.5089569091797,
+        0.1834419071674347,
+        0.2104942947626114,
+        0.03623158484697342,
+        -0.959545910358429
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/lowerarm_l",
+      "tags": ",fffffff",
+      "args": [
+        -148.28814697265625,
+        -270.06304931640625,
+        142.06643676757812,
+        -0.4746458828449249,
+        -0.00434095598757267,
+        -0.6793252229690552,
+        -0.5596519708633423
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/lowerarm_r",
+      "tags": ",fffffff",
+      "args": [
+        -232.57064819335938,
+        -265.8734436035156,
+        139.48751831054688,
+        -0.22531647980213165,
+        0.13332386314868927,
+        0.08796161413192749,
+        -0.961103618144989
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/hand_l",
+      "tags": ",fffffff",
+      "args": [
+        -147.3919219970703,
+        -251.5399169921875,
+        158.58311462402344,
+        -0.4328111708164215,
+        0.35295403003692627,
+        -0.7269516587257385,
+        -0.3995491862297058
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/hand_r",
+      "tags": ",fffffff",
+      "args": [
+        -255.94468688964844,
+        -259.033203125,
+        134.632080078125,
+        -0.23002779483795166,
+        0.014370089396834373,
+        0.15451571345329285,
+        -0.9607319831848145
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/neck",
+      "tags": ",fffffff",
+      "args": [
+        -190.81500244140625,
+        -266.8286437988281,
+        153.7645263671875,
+        0.15996026992797852,
+        0.011993725784122944,
+        0.08710603415966034,
+        -0.9831997156143188
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/head",
+      "tags": ",fffffff",
+      "args": [
+        -190.783935546875,
+        -264.5303955078125,
+        160.64932250976562,
+        0.27422526478767395,
+        -0.041202351450920105,
+        -0.08730040490627289,
+        -0.9568081498146057
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/thigh_l",
+      "tags": ",fffffff",
+      "args": [
+        -179.2749481201172,
+        -273.9917907714844,
+        95.39778900146484,
+        -0.09464043378829956,
+        0.05606330558657646,
+        0.14036591351032257,
+        -0.9839702844619751
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/thigh_r",
+      "tags": ",fffffff",
+      "args": [
+        -196.70469665527344,
+        -268.8177185058594,
+        93.83102416992188,
+        -0.21090346574783325,
+        0.06853657960891724,
+        0.1346643567085266,
+        -0.9657577872276306
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/calf_l",
+      "tags": ",fffffff",
+      "args": [
+        -174.1020965576172,
+        -265.4980773925781,
+        56.0047607421875,
+        0.2226632684469223,
+        -0.05902145430445671,
+        0.3360324501991272,
+        -0.9132468104362488
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/calf_r",
+      "tags": ",fffffff",
+      "args": [
+        -187.93243408203125,
+        -252.0150146484375,
+        57.894561767578125,
+        0.006633574143052101,
+        0.05557805299758911,
+        0.0895628035068512,
+        -0.9944072365760803
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/foot_l",
+      "tags": ",fffffff",
+      "args": [
+        -189.07894897460938,
+        -282.48101806640625,
+        20.417381286621094,
+        0.2910427153110504,
+        -0.10117635875940323,
+        0.2273515909910202,
+        -0.9237796068191528
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/foot_r",
+      "tags": ",fffffff",
+      "args": [
+        -182.07106018066406,
+        -257.6658630371094,
+        16.50735092163086,
+        0.07504290342330933,
+        0.05667093023657799,
+        -0.07501845061779022,
+        -0.9927383661270142
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/toes_l",
+      "tags": ",fffffff",
+      "args": [
+        -186.949951171875,
+        -276.447021484375,
+        6.748008728027344,
+        0.2910427153110504,
+        -0.10117635875940323,
+        0.2273515909910202,
+        -0.9237796068191528
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/toes_r",
+      "tags": ",fffffff",
+      "args": [
+        -182.72308349609375,
+        -245.82522583007812,
+        7.170957565307617,
+        0.07504284381866455,
+        0.05667093023657799,
+        -0.07501846551895142,
+        -0.9927383065223694
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/thumb1_l",
+      "tags": ",fffffff",
+      "args": [
+        -151.17611694335938,
+        -249.9377899169922,
+        160.2944793701172,
+        -0.42505377531051636,
+        0.29029926657676697,
+        -0.6925997734069824,
+        -0.5053331255912781
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/thumb2_l",
+      "tags": ",fffffff",
+      "args": [
+        -154.72808837890625,
+        -248.6553192138672,
+        163.01817321777344,
+        -0.46351897716522217,
+        0.22148826718330383,
+        -0.6169416308403015,
+        -0.5962187647819519
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/thumb3_l",
+      "tags": ",fffffff",
+      "args": [
+        -156.8395233154297,
+        -246.8108367919922,
+        165.98324584960938,
+        -0.4837525486946106,
+        0.17088350653648376,
+        -0.5800961852073669,
+        -0.632669985294342
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/index1_l",
+      "tags": ",fffffff",
+      "args": [
+        -152.96437072753906,
+        -249.07675170898438,
+        168.0568389892578,
+        -0.4404312074184418,
+        0.34225738048553467,
+        -0.7197980880737305,
+        -0.41324490308761597
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/index2_l",
+      "tags": ",fffffff",
+      "args": [
+        -153.997802734375,
+        -248.09336853027344,
+        171.2501220703125,
+        -0.2826484441757202,
+        0.245136559009552,
+        -0.7966372966766357,
+        -0.4747493267059326
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/index3_l",
+      "tags": ",fffffff",
+      "args": [
+        -155.3018035888672,
+        -246.2416229248047,
+        173.34060668945312,
+        -0.22626647353172302,
+        0.20070837438106537,
+        -0.8165064454078674,
+        -0.4917694926261902
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/middle1_l",
+      "tags": ",fffffff",
+      "args": [
+        -150.6306610107422,
+        -248.2606201171875,
+        169.1252899169922,
+        -0.3946474492549896,
+        0.32726678252220154,
+        -0.7446547150611877,
+        -0.42736321687698364
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/middle2_l",
+      "tags": ",fffffff",
+      "args": [
+        -151.72413635253906,
+        -247.05152893066406,
+        172.04684448242188,
+        -0.16748009622097015,
+        0.19266949594020844,
+        -0.8259822726249695,
+        -0.5025758743286133
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/middle3_l",
+      "tags": ",fffffff",
+      "args": [
+        -153.11407470703125,
+        -244.65509033203125,
+        173.56370544433594,
+        -0.05432146042585373,
+        0.1224227175116539,
+        -0.8410699963569641,
+        -0.5240833759307861
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/ring1_l",
+      "tags": ",fffffff",
+      "args": [
+        -148.0717315673828,
+        -247.53968811035156,
+        169.1742401123047,
+        -0.35996583104133606,
+        0.2990052103996277,
+        -0.7622623443603516,
+        -0.44718798995018005
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/ring2_l",
+      "tags": ",fffffff",
+      "args": [
+        -149.2296905517578,
+        -246.02487182617188,
+        171.7957000732422,
+        -0.11789941042661667,
+        0.1529393494129181,
+        -0.8347175121307373,
+        -0.5157095193862915
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/ring3_l",
+      "tags": ",fffffff",
+      "args": [
+        -150.56094360351562,
+        -243.56422424316406,
+        172.85377502441406,
+        -0.008064523339271545,
+        0.08323359489440918,
+        -0.8429524898529053,
+        -0.5314499139785767
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/little1_l",
+      "tags": ",fffffff",
+      "args": [
+        -145.6615753173828,
+        -246.8437957763672,
+        168.57481384277344,
+        -0.3337598443031311,
+        0.28670990467071533,
+        -0.7769256830215454,
+        -0.4503204822540283
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/little2_l",
+      "tags": ",fffffff",
+      "args": [
+        -146.97018432617188,
+        -244.92604064941406,
+        171.4824676513672,
+        -0.196477010846138,
+        0.20409299433231354,
+        -0.8228085041046143,
+        -0.4926757216453552
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/little3_l",
+      "tags": ",fffffff",
+      "args": [
+        -148.0273895263672,
+        -243.20449829101562,
+        172.71888732910156,
+        -0.11632715910673141,
+        0.15314660966396332,
+        -0.838148832321167,
+        -0.5104128122329712
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/thumb1_r",
+      "tags": ",fffffff",
+      "args": [
+        -258.05963134765625,
+        -255.1673583984375,
+        134.00148010253906,
+        -0.20323392748832703,
+        0.08955751359462738,
+        0.05520086735486984,
+        -0.9734619855880737
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/thumb2_r",
+      "tags": ",fffffff",
+      "args": [
+        -261.0419921875,
+        -251.5919952392578,
+        133.95619201660156,
+        -0.1947547346353531,
+        0.12014175951480865,
+        -0.08328747749328613,
+        -0.9698970317840576
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/thumb3_r",
+      "tags": ",fffffff",
+      "args": [
+        -264.42529296875,
+        -249.40444946289062,
+        133.3081512451172,
+        -0.2039477825164795,
+        0.14083708822727203,
+        -0.15375478565692902,
+        -0.9565199613571167
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/index1_r",
+      "tags": ",fffffff",
+      "args": [
+        -265.7181396484375,
+        -253.53672790527344,
+        135.6990509033203,
+        -0.2318945676088333,
+        0.019818441942334175,
+        0.13521474599838257,
+        -0.9630935192108154
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/index2_r",
+      "tags": ",fffffff",
+      "args": [
+        -269.05902099609375,
+        -252.51036071777344,
+        135.8300323486328,
+        -0.20232971012592316,
+        0.22111687064170837,
+        0.17929288744926453,
+        -0.9370297193527222
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/index3_r",
+      "tags": ",fffffff",
+      "args": [
+        -271.6114807128906,
+        -251.10025024414062,
+        134.83197021484375,
+        -0.19565682113170624,
+        0.2936318516731262,
+        0.18950186669826508,
+        -0.9162906408309937
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/middle1_r",
+      "tags": ",fffffff",
+      "args": [
+        -266.98406982421875,
+        -255.8138885498047,
+        135.01641845703125,
+        -0.21865899860858917,
+        0.06977274268865585,
+        0.1566953808069229,
+        -0.9606077671051025
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/middle2_r",
+      "tags": ",fffffff",
+      "args": [
+        -270.1342468261719,
+        -254.69847106933594,
+        134.85743713378906,
+        -0.16536220908164978,
+        0.3391610085964203,
+        0.21220852434635162,
+        -0.9014396071434021
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/middle3_r",
+      "tags": ",fffffff",
+      "args": [
+        -272.3048400878906,
+        -253.13461303710938,
+        133.17855834960938,
+        -0.1354590207338333,
+        0.458249568939209,
+        0.23236475884914398,
+        -0.8471515774726868
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/ring1_r",
+      "tags": ",fffffff",
+      "args": [
+        -267.24957275390625,
+        -258.2938537597656,
+        134.0948028564453,
+        -0.21382677555084229,
+        0.12118527293205261,
+        0.1606549769639969,
+        -0.9559197425842285
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/ring2_r",
+      "tags": ",fffffff",
+      "args": [
+        -270.20623779296875,
+        -257.07659912109375,
+        133.5618896484375,
+        -0.15668132901191711,
+        0.3991013169288635,
+        0.21677544713020325,
+        -0.8770277500152588
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/ring3_r",
+      "tags": ",fffffff",
+      "args": [
+        -271.95892333984375,
+        -255.55148315429688,
+        131.6781463623047,
+        -0.1276368498802185,
+        0.5108124017715454,
+        0.23478186130523682,
+        -0.817103385925293
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/little1_r",
+      "tags": ",fffffff",
+      "args": [
+        -266.8894348144531,
+        -260.6089782714844,
+        133.01634216308594,
+        -0.21041080355644226,
+        0.1499398797750473,
+        0.1744803488254547,
+        -0.9501591324806213
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/little2_r",
+      "tags": ",fffffff",
+      "args": [
+        -270.2407531738281,
+        -259.2123107910156,
+        132.20240783691406,
+        -0.17865805327892303,
+        0.31084170937538147,
+        0.2073027789592743,
+        -0.9102115631103516
+      ]
+    },
+    {
+      "address": "/Dollars/BoneControl/little3_r",
+      "tags": ",fffffff",
+      "args": [
+        -271.9399108886719,
+        -258.0347595214844,
+        131.04635620117188,
+        -0.1592344492673874,
+        0.3988206684589386,
+        0.2224874049425125,
+        -0.8752638101577759
+      ]
+    },
+    {
+      "address": "/Dollars/Ext/Visibility",
+      "tags": ",ffffff",
+      "args": [
+        0.9999355673789978,
+        0.5754795670509338,
+        0.975655734539032,
+        0.0006242332747206092,
+        0.005618401803076267,
+        0.004771173465996981
+      ]
+    }
+  ]
+}

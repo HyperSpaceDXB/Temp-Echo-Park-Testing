@@ -1,0 +1,69 @@
+{
+  "candidate": "multihmr2",
+  "variant": "mhmr2-512",
+  "added_delay_frames": 0,
+  "runtime": "torch 2.11.0+cu128 CUDA 12.8 AMP fp16 eager",
+  "ran_in": "windows-native",
+  "output": {
+    "joint_count": 19,
+    "gives_rotations": true,
+    "rotation_format": "6D internally, Anny 4x4 bone transforms",
+    "has_heel_toe": true,
+    "has_contact": false,
+    "per_joint_confidence": false,
+    "causal": true
+  },
+  "other_gpu_jobs_running": true,
+  "vram_peak_mb_process": 2189.53515625,
+  "process_source": "Windows dedicated",
+  "torch_peak_allocated_mib": 1958.80810546875,
+  "torch_peak_reserved_mib": 2058.0,
+  "total_ms_by_detection_count": {
+    "4": {
+      "frames": 1,
+      "mean": 154.63180001825094,
+      "p95": 154.63180001825094
+    },
+    "5": {
+      "frames": 233,
+      "mean": 154.58740729462883,
+      "p95": 210.92440001666546
+    },
+    "6": {
+      "frames": 23,
+      "mean": 152.37471737655932,
+      "p95": 176.8981599016115
+    },
+    "7": {
+      "frames": 11,
+      "mean": 148.16856367344207,
+      "p95": 171.4262500172481
+    }
+  },
+  "notes": "Long edge 512. One pass including CPU copy and FeatPelvisTracker. No separate detector. Pose/person amortizes frame time over detections. 15 pivots plus Anny mesh heels and big toes. VRAM process source in process_source. Sharing flag samples other NVML compute PIDs every 60 frames.",
+  "clip": "c3_group.mp4",
+  "frames": 288,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "clip_fps": 23.976023976023978,
+  "people_per_frame_mean": 5.152777777777778,
+  "timing_ms": {
+    "detect_per_frame": {
+      "mean": 0,
+      "p95": 0
+    },
+    "pose_per_person": {
+      "mean": 29.8467994217742,
+      "p95": 42.093432019464665
+    },
+    "total_per_frame": {
+      "mean": 154.1342179094608,
+      "p95": 210.38884005974978
+    }
+  },
+  "fps_end_to_end": 6.487852039366138,
+  "vram_peak_mb_gpu_total": 2821.8203125,
+  "vram_baseline_mb_gpu_total": 607.625
+}
