@@ -1,0 +1,44 @@
+{
+  "candidate": "sam3dbody",
+  "variant": "sam3dbody",
+  "runtime": "torch 2.11.0+cu128 DINOv3 BF16, FP32 decoder",
+  "ran_in": "windows-native",
+  "added_delay_frames": 0,
+  "other_gpu_jobs_running": false,
+  "vram_peak_mb_process": 3034.12646484375,
+  "output": {
+    "joint_count": 70,
+    "gives_rotations": true,
+    "rotation_format": "MHR global 3x3 matrices",
+    "has_heel_toe": true,
+    "has_contact": false,
+    "per_joint_confidence": false,
+    "causal": true
+  },
+  "notes": "Frame stride 1, source frame = row index * 1. GPU sharing estimated from baseline and GPU peak vs PyTorch peak. YOLO11m-pose (max_det=300, tallest=False), MoGe2-L frame 0 focal 1248.1px. Full 512. Process peak is PyTorch allocated. Timings by detection count {\"2\": {\"frames\": 327, \"mean_ms\": 921.9247996963743, \"p95_ms\": 968.6838401248679}, \"1\": {\"frames\": 13, \"mean_ms\": 739.3059154363492, \"p95_ms\": 1124.4230002164825}}",
+  "clip": "c4_hard.mp4",
+  "frames": 360,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "clip_fps": 30.0,
+  "people_per_frame_mean": 1.9638888888888888,
+  "timing_ms": {
+    "detect_per_frame": {
+      "mean": 17.862624711329666,
+      "p95": 26.42704498721287
+    },
+    "pose_per_person": {
+      "mean": 457.24805067481844,
+      "p95": 482.30134998448193
+    },
+    "total_per_frame": {
+      "mean": 914.9423129452557,
+      "p95": 969.6838001371361
+    }
+  },
+  "fps_end_to_end": 1.0929650818978285,
+  "vram_peak_mb_gpu_total": 3836.0,
+  "vram_baseline_mb_gpu_total": 438.0
+}

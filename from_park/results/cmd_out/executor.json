@@ -1,0 +1,13 @@
+{
+    "time":  "2026-12-22T01:22:36.6594459+04:00",
+    "computer":  "HYPERSPACE",
+    "running":  null,
+    "since":  null,
+    "waiting":  0,
+    "queue":  [
+
+              ],
+    "done":  0,
+    "stop":  null,
+    "stop_at":  "01:27"
+}

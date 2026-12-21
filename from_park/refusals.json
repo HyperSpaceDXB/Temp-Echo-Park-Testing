@@ -1,8 +1,5 @@
 {
     "refused":  [
-                    {
-                        "file":  "rehearsal-0016b.json",
-                        "reason":  "brief name already has different content"
-                    }
+
                 ]
 }

@@ -1,0 +1,60 @@
+[
+  {
+    "before": "2026-12-21T16:13:55+04:00",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "driver": "591.91",
+    "used_mib": 356,
+    "utilization": 3,
+    "compute": [
+      "Dollars_MONO.exe"
+    ],
+    "unreal": false,
+    "mono": true,
+    "mono_lock": false,
+    "command": [
+      "D:\\UE\\EchoParkv2\\bakeoff\\rtmw3d\\run.cmd",
+      "--clip",
+      "D:\\UE\\EchoParkv2\\bakeoff\\clips\\c1_solo.mp4",
+      "--out",
+      "D:\\UE\\EchoParkv2\\bakeoff\\results\\final\\rtmw3d\\rtmw3d-x-one\\c1_solo",
+      "--variant",
+      "rtmw3d-x"
+    ],
+    "RTMW_EP": "trt",
+    "RTMW_LIMIT_PEOPLE": "1",
+    "outside_python_seen": false,
+    "seconds": 25.67,
+    "exit_code": 0,
+    "valid": true,
+    "excluded": "First box sometimes selected mural. Repeated with tallest box."
+  },
+  {
+    "before": "2026-12-21T16:33:09+04:00",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "driver": "591.91",
+    "used_mib": 356,
+    "utilization": 3,
+    "compute": [
+      "Dollars_MONO.exe"
+    ],
+    "unreal": false,
+    "mono": true,
+    "mono_lock": false,
+    "command": [
+      "D:\\UE\\EchoParkv2\\bakeoff\\rtmw3d\\run.cmd",
+      "--clip",
+      "D:\\UE\\EchoParkv2\\bakeoff\\clips\\c1_solo.mp4",
+      "--out",
+      "D:\\UE\\EchoParkv2\\bakeoff\\results\\final\\rtmw3d\\rtmw3d-x-one\\c1_solo",
+      "--variant",
+      "rtmw3d-x",
+      "--tallest"
+    ],
+    "RTMW_EP": "trt",
+    "RTMW_LIMIT_PEOPLE": "0",
+    "outside_python_seen": false,
+    "seconds": 25.03,
+    "exit_code": 0,
+    "valid": true
+  }
+]
